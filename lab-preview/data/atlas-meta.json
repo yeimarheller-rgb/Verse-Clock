@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "version": "4.10.3-LIVE.13165946",
-  "generatedAt": "2026-12-05T13:18:05.804Z",
-  "commodityGeneratedAt": "2026-12-05T13:18:08.055Z",
+  "generatedAt": "2026-12-06T13:25:30.907Z",
+  "commodityGeneratedAt": "2026-12-06T13:25:33.052Z",
   "commodityCoverage": {
     "commoditiesScanned": 206,
     "resourceCommodities": 72,
@@ -10,7 +10,7 @@
     "resourceLinks": 2580,
     "unmatchedLocationLinks": 0
   },
-  "enrichedGeneratedAt": "2026-12-05T13:18:05.804Z",
+  "enrichedGeneratedAt": "2026-12-06T13:25:30.907Z",
   "catalogTotal": 2017,
   "enrichedCount": 2017,
   "coverage": {
@@ -68,5 +68,5 @@
     "withLoot": 0,
     "withServices": 10
   },
-  "qualityGeneratedAt": "2026-12-05T13:18:08.181Z"
+  "qualityGeneratedAt": "2026-12-06T13:25:33.172Z"
 }
