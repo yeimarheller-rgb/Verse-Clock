@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "4.10.3-LIVE.13165946",
-  "generatedAt": "2026-12-07T15:13:27.445Z",
+  "generatedAt": "2026-12-08T15:28:00.555Z",
   "catalogTotal": 2017,
-  "enrichedCount": 2017,
+  "enrichedCount": 2018,
   "coverage": {
     "missions": 6,
     "resources": 0,
@@ -38142,6 +38142,21 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-11-20T15:32:30.665Z"
+    },
+    {
+      "id": "2b258849-502e-4aa3-b7c8-499c5369c91e",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2b258849-502e-4aa3-b7c8-499c5369c91e",
+        "version": "4.10.3-LIVE.13165946",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-08T15:28:00.374Z"
     }
   ]
 }
