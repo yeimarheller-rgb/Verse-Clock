@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:02:22.982Z",
+  "generatedAt": "2026-12-28T13:02:40.809Z",
   "catalogTotal": 2029,
-  "enrichedCount": 150,
+  "enrichedCount": 175,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -2339,6 +2339,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:02:22.802Z"
+    },
+    {
+      "id": "1333f125-97ac-4905-99fa-eae6a21587c6",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1333f125-97ac-4905-99fa-eae6a21587c6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:25.391Z"
+    },
+    {
+      "id": "af53669f-655d-4df1-a8ca-8f6e8109ba8f",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "af53669f-655d-4df1-a8ca-8f6e8109ba8f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:25.874Z"
+    },
+    {
+      "id": "1b0b3b60-c24c-4eb5-85a2-9755bbcacbec",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1b0b3b60-c24c-4eb5-85a2-9755bbcacbec",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:26.489Z"
+    },
+    {
+      "id": "026dec28-05b5-435f-8a2b-c723e44e3ffb",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "026dec28-05b5-435f-8a2b-c723e44e3ffb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:26.942Z"
+    },
+    {
+      "id": "f2d53ff3-a96c-4a27-9d4c-5708972978f2",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f2d53ff3-a96c-4a27-9d4c-5708972978f2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:27.993Z"
+    },
+    {
+      "id": "e4b2b315-80a3-4fab-b910-19917c5d568f",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e4b2b315-80a3-4fab-b910-19917c5d568f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:28.453Z"
+    },
+    {
+      "id": "7f154b15-5368-4c81-8f7c-f4c65bccd613",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7f154b15-5368-4c81-8f7c-f4c65bccd613",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:29.142Z"
+    },
+    {
+      "id": "6816ae44-f83a-4264-a364-12b8faeb6294",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6816ae44-f83a-4264-a364-12b8faeb6294",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:29.826Z"
+    },
+    {
+      "id": "9ea843c6-b688-49cc-8838-1064906a7f93",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9ea843c6-b688-49cc-8838-1064906a7f93",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:30.270Z"
+    },
+    {
+      "id": "ac4eff81-cea3-4dc8-9a2f-a7a4ed665fb2",
+      "name": "Devlin Scrap & Salvage",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ac4eff81-cea3-4dc8-9a2f-a7a4ed665fb2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:31.019Z"
+    },
+    {
+      "id": "e58aad93-edd0-43b6-878c-255b604daeb5",
+      "name": "Dinger's Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e58aad93-edd0-43b6-878c-255b604daeb5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:31.772Z"
+    },
+    {
+      "id": "02b06d19-0da6-473c-ad49-2f43516231a5",
+      "name": "Downlow",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "02b06d19-0da6-473c-ad49-2f43516231a5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:32.857Z"
+    },
+    {
+      "id": "a2c0879a-4cf7-4dd5-a04a-85e14c503041",
+      "name": "Drifters",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a2c0879a-4cf7-4dd5-a04a-85e14c503041",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:33.371Z"
+    },
+    {
+      "id": "ab6ea528-d0e1-4486-b475-5da18f34c9f9",
+      "name": "Dudley Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ab6ea528-d0e1-4486-b475-5da18f34c9f9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:33.868Z"
+    },
+    {
+      "id": "43b2fb8b-1713-481f-8a90-db577cdd8d82",
+      "name": "Dunboro",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "43b2fb8b-1713-481f-8a90-db577cdd8d82",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:34.496Z"
+    },
+    {
+      "id": "71bc11e5-1302-4f88-b7f9-e6d980331a8f",
+      "name": "Dunlow Ridge Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "71bc11e5-1302-4f88-b7f9-e6d980331a8f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:34.951Z"
+    },
+    {
+      "id": "e188371f-7aaa-4ed3-b396-294dc874119a",
+      "name": "Dupree Industrial Manufacturing Facility",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e188371f-7aaa-4ed3-b396-294dc874119a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:35.482Z"
+    },
+    {
+      "id": "52593d44-f3c5-4f38-a46a-ab509627efd4",
+      "name": "Eager Flats Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "52593d44-f3c5-4f38-a46a-ab509627efd4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:36.120Z"
+    },
+    {
+      "id": "1427271e-0ee7-4620-9b91-a954d0124fda",
+      "name": "Echo Isle",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1427271e-0ee7-4620-9b91-a954d0124fda",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:36.847Z"
+    },
+    {
+      "id": "5b6794fd-cb3b-453f-9ad3-f331e957d337",
+      "name": "Elsewhere",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5b6794fd-cb3b-453f-9ad3-f331e957d337",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:37.381Z"
+    },
+    {
+      "id": "73cb1196-062e-42c9-99dc-cf66802807d7",
+      "name": "Empire Health Services Medstation",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "73cb1196-062e-42c9-99dc-cf66802807d7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:37.850Z"
+    },
+    {
+      "id": "171b08de-64ab-4345-b8d3-1af0a8ade6be",
+      "name": "Empyrean Park",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "171b08de-64ab-4345-b8d3-1af0a8ade6be",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:38.412Z"
+    },
+    {
+      "id": "a98cfddb-1671-4abe-82e0-b368f2904977",
+      "name": "Endgame Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a98cfddb-1671-4abe-82e0-b368f2904977",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:39.467Z"
+    },
+    {
+      "id": "696137ba-d383-4701-afd8-a6aa97780d3f",
+      "name": "Everus Harbor Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "696137ba-d383-4701-afd8-a6aa97780d3f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:40.079Z"
+    },
+    {
+      "id": "ffab0e7d-7874-412b-8894-7b310880af1b",
+      "name": "Fallow Field",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ffab0e7d-7874-412b-8894-7b310880af1b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:40.629Z"
     }
   ]
 }
