@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:03:16.910Z",
+  "generatedAt": "2026-12-28T13:03:35.277Z",
   "catalogTotal": 2029,
-  "enrichedCount": 225,
+  "enrichedCount": 250,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -3464,6 +3464,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:03:16.729Z"
+    },
+    {
+      "id": "8cd86a33-a3b4-47ed-9e35-9351b84f108d",
+      "name": "HDPC-Cassillo",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8cd86a33-a3b4-47ed-9e35-9351b84f108d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:19.808Z"
+    },
+    {
+      "id": "0f53ff9f-7fb1-4c8e-b26e-1438e9261e68",
+      "name": "HDPC-Farnesway",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0f53ff9f-7fb1-4c8e-b26e-1438e9261e68",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:20.318Z"
+    },
+    {
+      "id": "afbe55fc-d07f-4697-9a50-c76d0a8b97f0",
+      "name": "HDRSO-Baier",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "afbe55fc-d07f-4697-9a50-c76d0a8b97f0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:21.046Z"
+    },
+    {
+      "id": "81a14c69-e391-472d-9e61-863684d7b758",
+      "name": "HDRSO-Bardie",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "81a14c69-e391-472d-9e61-863684d7b758",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:21.739Z"
+    },
+    {
+      "id": "3a7af953-61c0-4aa0-87fb-888dd82891c8",
+      "name": "HDRSO-Bersch",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3a7af953-61c0-4aa0-87fb-888dd82891c8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:22.217Z"
+    },
+    {
+      "id": "8ea5c66c-eab0-4874-8f22-a643fd4f7400",
+      "name": "HDRSO-Bowes",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8ea5c66c-eab0-4874-8f22-a643fd4f7400",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:22.669Z"
+    },
+    {
+      "id": "0276cc47-3fba-4995-9a18-d49a0cab077f",
+      "name": "HDRSO-Brel",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0276cc47-3fba-4995-9a18-d49a0cab077f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:23.099Z"
+    },
+    {
+      "id": "40fe989c-8cdb-45dd-97b1-cdc154d390b2",
+      "name": "HDRSO-Cronshaw",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "40fe989c-8cdb-45dd-97b1-cdc154d390b2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:23.545Z"
+    },
+    {
+      "id": "bb35f8b6-fb5a-4662-8e9c-dd09aa1ee95e",
+      "name": "HDRSO-Foster",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bb35f8b6-fb5a-4662-8e9c-dd09aa1ee95e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:23.995Z"
+    },
+    {
+      "id": "4358eeb7-cafd-4878-83a9-83c9872a7451",
+      "name": "HDRSO-Franz",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4358eeb7-cafd-4878-83a9-83c9872a7451",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:24.782Z"
+    },
+    {
+      "id": "ed2047f1-c76f-44da-8005-86d4833887bb",
+      "name": "HDRSO-Giblin",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ed2047f1-c76f-44da-8005-86d4833887bb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:25.867Z"
+    },
+    {
+      "id": "c18791da-b7ff-4c60-b0cb-4a14b54a2361",
+      "name": "HDRSO-Hosley",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c18791da-b7ff-4c60-b0cb-4a14b54a2361",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:26.401Z"
+    },
+    {
+      "id": "0792815f-d7b7-45ea-bce8-9150436d04e4",
+      "name": "HDRSO-Malloy",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0792815f-d7b7-45ea-bce8-9150436d04e4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:26.924Z"
+    },
+    {
+      "id": "be8c80ab-1e6f-489e-9e6d-93ce433ceaff",
+      "name": "HDRSO-Marling",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "be8c80ab-1e6f-489e-9e6d-93ce433ceaff",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:27.407Z"
+    },
+    {
+      "id": "318ca5a8-637f-4f6c-8009-2a49d00dcfb3",
+      "name": "HDRSO-McKuen",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "318ca5a8-637f-4f6c-8009-2a49d00dcfb3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:27.867Z"
+    },
+    {
+      "id": "335afae8-3086-4e12-8c88-f827204e235a",
+      "name": "HDRSO-Newman",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "335afae8-3086-4e12-8c88-f827204e235a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:28.353Z"
+    },
+    {
+      "id": "ecbe605d-19a8-4712-b415-f08f6a0e8875",
+      "name": "HDRSO-Olliff",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ecbe605d-19a8-4712-b415-f08f6a0e8875",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:29.048Z"
+    },
+    {
+      "id": "75ca5d40-a1b2-4b7b-ad06-fc0535bf46e2",
+      "name": "HDRSO-Pearce",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "75ca5d40-a1b2-4b7b-ad06-fc0535bf46e2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:29.705Z"
+    },
+    {
+      "id": "2f9bdf8a-20ae-49c4-8d93-02fe35637dc8",
+      "name": "HDRSO-Sheppard",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2f9bdf8a-20ae-49c4-8d93-02fe35637dc8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:30.602Z"
+    },
+    {
+      "id": "4afac518-011b-4b26-9842-0b52d06c056a",
+      "name": "HDRSO-Sims",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4afac518-011b-4b26-9842-0b52d06c056a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:31.311Z"
+    },
+    {
+      "id": "69478e8a-ea01-42e9-8f7d-300c54e81d29",
+      "name": "HDRSO-Stott",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "69478e8a-ea01-42e9-8f7d-300c54e81d29",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:32.395Z"
+    },
+    {
+      "id": "47aea516-d208-48be-907e-5ca402099fbb",
+      "name": "HDRSO-Tillman",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "47aea516-d208-48be-907e-5ca402099fbb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:33.041Z"
+    },
+    {
+      "id": "c87ddc97-b469-4813-927d-2b3c94b75fa5",
+      "name": "HDRSO-Walker",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c87ddc97-b469-4813-927d-2b3c94b75fa5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:33.651Z"
+    },
+    {
+      "id": "251c67e1-942f-41aa-9a51-d3b13f769c93",
+      "name": "HDRSO-Wyatt",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "251c67e1-942f-41aa-9a51-d3b13f769c93",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:34.480Z"
+    },
+    {
+      "id": "fbf92766-c1bd-459f-924f-5c0a09ce54d8",
+      "name": "HDSF-Adlai",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fbf92766-c1bd-459f-924f-5c0a09ce54d8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:03:35.097Z"
     }
   ]
 }
