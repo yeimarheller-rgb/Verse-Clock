@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:00:48.066Z",
+  "generatedAt": "2026-12-28T13:01:08.149Z",
   "catalogTotal": 2029,
-  "enrichedCount": 25,
+  "enrichedCount": 50,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 0
+    "nearby": 6
   },
   "locations": [
     {
@@ -384,6 +384,432 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:00:47.886Z"
+    },
+    {
+      "id": "2e6edabc-e698-400c-b000-d67f723e2e28",
+      "name": "<= UNINITIALIZED =>",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "Admin Center",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Brushwood",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Hartmoore",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Solanki",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2e6edabc-e698-400c-b000-d67f723e2e28",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:50.903Z"
+    },
+    {
+      "id": "1d21486a-f80c-44b0-a88b-c642efb42b8c",
+      "name": "<= UNINITIALIZED =>",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1d21486a-f80c-44b0-a88b-c642efb42b8c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:51.486Z"
+    },
+    {
+      "id": "7237311b-a1a8-4f01-9658-b8d9911b3ab7",
+      "name": "<= UNINITIALIZED =>",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7237311b-a1a8-4f01-9658-b8d9911b3ab7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:51.923Z"
+    },
+    {
+      "id": "80a0a96d-4c24-4961-8422-3e9a5a98a98d",
+      "name": "<= UNINITIALIZED =>",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "80a0a96d-4c24-4961-8422-3e9a5a98a98d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:52.956Z"
+    },
+    {
+      "id": "c0c47e3f-6a2d-41b4-9af5-6eecee5c216e",
+      "name": "<= UNINITIALIZED =>",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c0c47e3f-6a2d-41b4-9af5-6eecee5c216e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:53.775Z"
+    },
+    {
+      "id": "51aeeae8-6146-48ab-9fe3-89ce30879d9a",
+      "name": "Adair's Retreat",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "51aeeae8-6146-48ab-9fe3-89ce30879d9a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:54.921Z"
+    },
+    {
+      "id": "6f9547a6-341a-4c2e-ac3f-fda96a0bb81b",
+      "name": "Admin Center",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6f9547a6-341a-4c2e-ac3f-fda96a0bb81b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:55.571Z"
+    },
+    {
+      "id": "43a9b3df-8f4e-495c-99bb-e0250aeaec54",
+      "name": "Afterlife",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "43a9b3df-8f4e-495c-99bb-e0250aeaec54",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:56.179Z"
+    },
+    {
+      "id": "7d972948-8e00-4239-bf6e-bdaf32ea4363",
+      "name": "Ako's Return",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7d972948-8e00-4239-bf6e-bdaf32ea4363",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:57.186Z"
+    },
+    {
+      "id": "d6961b07-6b08-4a44-b658-9610bb3bc49a",
+      "name": "ARC-L1 Wide Forest Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d6961b07-6b08-4a44-b658-9610bb3bc49a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:57.804Z"
+    },
+    {
+      "id": "59485d8c-7947-4e00-871c-d35f6451aab8",
+      "name": "ARC-L1 Wide Forest Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "ARC-L1 Wide Forest Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "59485d8c-7947-4e00-871c-d35f6451aab8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:58.406Z"
+    },
+    {
+      "id": "62db4948-277a-4bc5-b6c9-d376eaf76c86",
+      "name": "ARC-L2 Lively Pathway Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "62db4948-277a-4bc5-b6c9-d376eaf76c86",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:58.924Z"
+    },
+    {
+      "id": "45b909df-7b0c-40c9-ab83-a7cd7d3a980f",
+      "name": "ARC-L2 Lively Pathway Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "ARC-L2 Lively Pathway Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "45b909df-7b0c-40c9-ab83-a7cd7d3a980f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:00:59.501Z"
+    },
+    {
+      "id": "8338308e-1288-4ecb-b4e8-dbe272180665",
+      "name": "ARC-L3 Modern Express Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8338308e-1288-4ecb-b4e8-dbe272180665",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:00.137Z"
+    },
+    {
+      "id": "3a43118d-b1b7-4822-8fb2-13f7abe6ac8b",
+      "name": "ARC-L3 Modern Express Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "ARC-L3 Modern Express Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3a43118d-b1b7-4822-8fb2-13f7abe6ac8b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:00.860Z"
+    },
+    {
+      "id": "642fa3a6-f9c5-42f2-8685-1dcd01f475cc",
+      "name": "ARC-L4 Faint Glen Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "642fa3a6-f9c5-42f2-8685-1dcd01f475cc",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:01.306Z"
+    },
+    {
+      "id": "2dbccd4e-81de-45fa-a24c-cd32d29a8ec4",
+      "name": "ARC-L4 Faint Glen Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "ARC-L4 Faint Glen Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2dbccd4e-81de-45fa-a24c-cd32d29a8ec4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:01.847Z"
+    },
+    {
+      "id": "258dc922-4fd6-4f66-a822-abaf8db9f6c4",
+      "name": "ARC-L5 Yellow Core Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "258dc922-4fd6-4f66-a822-abaf8db9f6c4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:02.851Z"
+    },
+    {
+      "id": "137c093d-a3fd-47ce-bd78-94772ce8f46e",
+      "name": "ARC-L5 Yellow Core Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "ARC-L5 Yellow Core Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "137c093d-a3fd-47ce-bd78-94772ce8f46e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:03.527Z"
+    },
+    {
+      "id": "42cb64bc-0f83-48ce-8ada-f63ad61e1d2c",
+      "name": "ArcCorp Mining Area 045",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "42cb64bc-0f83-48ce-8ada-f63ad61e1d2c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:04.225Z"
+    },
+    {
+      "id": "dd89bae8-d170-45f4-8d2d-f4677254e4f7",
+      "name": "ArcCorp Mining Area 048",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dd89bae8-d170-45f4-8d2d-f4677254e4f7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:04.927Z"
+    },
+    {
+      "id": "63a3482b-59a3-4c95-923f-77ac16b39d91",
+      "name": "ArcCorp Mining Area 056",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "63a3482b-59a3-4c95-923f-77ac16b39d91",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:05.906Z"
+    },
+    {
+      "id": "6ba5e25d-4096-433e-91bd-28d46cdf42e0",
+      "name": "ArcCorp Mining Area 061",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6ba5e25d-4096-433e-91bd-28d46cdf42e0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:06.471Z"
+    },
+    {
+      "id": "22a991e5-af7a-4eeb-826f-2f625cb58586",
+      "name": "ArcCorp Mining Area 141",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "22a991e5-af7a-4eeb-826f-2f625cb58586",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:07.253Z"
+    },
+    {
+      "id": "458d5f25-d74f-461f-ae8f-ea7358f9fc78",
+      "name": "ArcCorp Mining Area 157",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "458d5f25-d74f-461f-ae8f-ea7358f9fc78",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:07.968Z"
     }
   ]
 }
