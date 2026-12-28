@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:02:03.954Z",
+  "generatedAt": "2026-12-28T13:02:22.982Z",
   "catalogTotal": 2029,
-  "enrichedCount": 125,
+  "enrichedCount": 150,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 9
+    "nearby": 10
   },
   "locations": [
     {
@@ -1958,6 +1958,387 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:02:03.773Z"
+    },
+    {
+      "id": "9926b1c9-a4de-497b-9c0e-eef252dbec4c",
+      "name": "CRU-L5 Beautiful Glen Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9926b1c9-a4de-497b-9c0e-eef252dbec4c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:07.402Z"
+    },
+    {
+      "id": "5905eecd-258a-4046-ad08-90571c41b03c",
+      "name": "CRU-L5 Beautiful Glen Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "CRU-L5 Beautiful Glen Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5905eecd-258a-4046-ad08-90571c41b03c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:08.673Z"
+    },
+    {
+      "id": "7ce9f0a0-8e11-4042-8774-63054eaba81e",
+      "name": "Cry-Astro Processing Plant 19-02",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7ce9f0a0-8e11-4042-8774-63054eaba81e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:09.327Z"
+    },
+    {
+      "id": "c6f11bca-c6af-4420-a83f-bfbac5598e77",
+      "name": "Cry-Astro Processing Plant 34-12",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c6f11bca-c6af-4420-a83f-bfbac5598e77",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:09.993Z"
+    },
+    {
+      "id": "50a868c0-07dc-480b-9282-46067bf015e1",
+      "name": "Cutter's Rig",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "50a868c0-07dc-480b-9282-46067bf015e1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:10.458Z"
+    },
+    {
+      "id": "67c94c08-4e5a-4566-bc8b-bf54ef61939a",
+      "name": "Deakins Research Outpost",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "67c94c08-4e5a-4566-bc8b-bf54ef61939a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:10.995Z"
+    },
+    {
+      "id": "2f3f79cc-3364-474e-98b0-5db28dc0ec6a",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2f3f79cc-3364-474e-98b0-5db28dc0ec6a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:11.620Z"
+    },
+    {
+      "id": "624ca6d8-302c-4eeb-b3d6-b8086fe61c7c",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "624ca6d8-302c-4eeb-b3d6-b8086fe61c7c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:12.534Z"
+    },
+    {
+      "id": "67b26f30-bc36-4c3f-b143-d5beda464d7e",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "67b26f30-bc36-4c3f-b143-d5beda464d7e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:12.980Z"
+    },
+    {
+      "id": "91a30b4e-99e1-41fe-913f-82ce50e60a55",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "91a30b4e-99e1-41fe-913f-82ce50e60a55",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:13.536Z"
+    },
+    {
+      "id": "b7c99c15-54be-418e-bd06-e6e524b767c6",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b7c99c15-54be-418e-bd06-e6e524b767c6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:14.363Z"
+    },
+    {
+      "id": "39950709-3729-4bc4-8ce9-973689c65c24",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "39950709-3729-4bc4-8ce9-973689c65c24",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:14.943Z"
+    },
+    {
+      "id": "8087b033-4aec-49c5-930c-5054c206d237",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8087b033-4aec-49c5-930c-5054c206d237",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:15.485Z"
+    },
+    {
+      "id": "0af37acd-99ab-476c-a383-44e5638de224",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0af37acd-99ab-476c-a383-44e5638de224",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:15.932Z"
+    },
+    {
+      "id": "a33f733c-242b-49e0-b2a9-b4cbebf91d6d",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a33f733c-242b-49e0-b2a9-b4cbebf91d6d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:16.730Z"
+    },
+    {
+      "id": "7383d3d4-fa9c-4e57-bfa1-ad6f0085c92f",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7383d3d4-fa9c-4e57-bfa1-ad6f0085c92f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:17.374Z"
+    },
+    {
+      "id": "6869bdde-5d35-4459-b17e-6d969fc4d918",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6869bdde-5d35-4459-b17e-6d969fc4d918",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:17.976Z"
+    },
+    {
+      "id": "06ed053f-b45b-420d-bd28-d625720ca16b",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "06ed053f-b45b-420d-bd28-d625720ca16b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:18.594Z"
+    },
+    {
+      "id": "8d828d5e-dff1-4a40-9afd-853efd17af0d",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8d828d5e-dff1-4a40-9afd-853efd17af0d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:19.079Z"
+    },
+    {
+      "id": "c9e73da3-d3bc-4646-98e9-fe19c0162f58",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c9e73da3-d3bc-4646-98e9-fe19c0162f58",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:19.569Z"
+    },
+    {
+      "id": "dfc4e255-b7db-4239-a87d-0fe599e2b116",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dfc4e255-b7db-4239-a87d-0fe599e2b116",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:20.151Z"
+    },
+    {
+      "id": "e60527c2-2c75-492b-9dae-50a7576866d7",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e60527c2-2c75-492b-9dae-50a7576866d7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:20.768Z"
+    },
+    {
+      "id": "37169606-93f7-48ee-9d14-33d13c6faaad",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "37169606-93f7-48ee-9d14-33d13c6faaad",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:21.460Z"
+    },
+    {
+      "id": "c3ea7e95-231b-4da4-827b-6db4c84e2b60",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c3ea7e95-231b-4da4-827b-6db4c84e2b60",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:21.979Z"
+    },
+    {
+      "id": "b5de6a7a-80c0-4fbf-a343-3d1260790e2d",
+      "name": "Derelict Outpost",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b5de6a7a-80c0-4fbf-a343-3d1260790e2d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:22.802Z"
     }
   ]
 }
