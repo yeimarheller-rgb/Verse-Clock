@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:02:40.809Z",
+  "generatedAt": "2026-12-28T13:02:59.336Z",
   "catalogTotal": 2029,
-  "enrichedCount": 175,
+  "enrichedCount": 200,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -2714,6 +2714,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:02:40.629Z"
+    },
+    {
+      "id": "f3f28c8d-9891-44f2-8c4f-502039645dde",
+      "name": "Farro Data Center I",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f3f28c8d-9891-44f2-8c4f-502039645dde",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:43.229Z"
+    },
+    {
+      "id": "bae9d976-d314-4998-a1f9-555619769436",
+      "name": "Farro Data Center II",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bae9d976-d314-4998-a1f9-555619769436",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:43.711Z"
+    },
+    {
+      "id": "f884b3ca-6a43-45d9-b37e-3dc5e2fa5acc",
+      "name": "Farro Data Center III",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f884b3ca-6a43-45d9-b37e-3dc5e2fa5acc",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:44.254Z"
+    },
+    {
+      "id": "df7a76c9-7a37-4028-b584-f53a930f848c",
+      "name": "Farro Data Center IV",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "df7a76c9-7a37-4028-b584-f53a930f848c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:44.783Z"
+    },
+    {
+      "id": "142f694d-6d72-4915-bfa1-ead77af036ce",
+      "name": "Farro Data Center IX",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "142f694d-6d72-4915-bfa1-ead77af036ce",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:45.579Z"
+    },
+    {
+      "id": "8f348f9f-48bc-4a4d-923a-6ea8751792ae",
+      "name": "Farro Data Center V",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8f348f9f-48bc-4a4d-923a-6ea8751792ae",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:46.094Z"
+    },
+    {
+      "id": "fa914ecb-2c0e-4512-987c-ecd5dfeed408",
+      "name": "Farro Data Center VI",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fa914ecb-2c0e-4512-987c-ecd5dfeed408",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:46.610Z"
+    },
+    {
+      "id": "27f1a509-4775-437a-a0a9-88205cfc019a",
+      "name": "Farro Data Center VII",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "27f1a509-4775-437a-a0a9-88205cfc019a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:47.643Z"
+    },
+    {
+      "id": "90879129-2010-474b-81c3-0416964d6f81",
+      "name": "Farro Data Center VIII",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "90879129-2010-474b-81c3-0416964d6f81",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:48.179Z"
+    },
+    {
+      "id": "acb7dde1-23f5-48c7-b7c8-0ab6585815f6",
+      "name": "Farro Data Center X",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "acb7dde1-23f5-48c7-b7c8-0ab6585815f6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:49.389Z"
+    },
+    {
+      "id": "858b3afc-eb98-488f-a70f-7e2fc9152f10",
+      "name": "Feo Canyon Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "858b3afc-eb98-488f-a70f-7e2fc9152f10",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:50.685Z"
+    },
+    {
+      "id": "fb813913-5031-4c71-be44-5d1924866680",
+      "name": "Fetch",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fb813913-5031-4c71-be44-5d1924866680",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:51.214Z"
+    },
+    {
+      "id": "8f8f7b55-bca3-425d-b004-d123c2fc95f8",
+      "name": "Finn's Folly",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8f8f7b55-bca3-425d-b004-d123c2fc95f8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:51.661Z"
+    },
+    {
+      "id": "cfc3f6d6-5667-4ef0-a761-a495bc0dece5",
+      "name": "Flanagan's Ravine Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "cfc3f6d6-5667-4ef0-a761-a495bc0dece5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:52.105Z"
+    },
+    {
+      "id": "7bdef226-f0c2-4877-81cb-d97731cd6fc7",
+      "name": "Frigid Knot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7bdef226-f0c2-4877-81cb-d97731cd6fc7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:52.727Z"
+    },
+    {
+      "id": "1b236025-3b0d-489b-a3c1-52bec07693c6",
+      "name": "Frostbite",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1b236025-3b0d-489b-a3c1-52bec07693c6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:53.174Z"
+    },
+    {
+      "id": "d0997029-bcf2-4f28-919a-68a9ff637281",
+      "name": "Gallete Family Farms",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d0997029-bcf2-4f28-919a-68a9ff637281",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:53.653Z"
+    },
+    {
+      "id": "a2c17d34-8f41-4e16-b236-c8196588857d",
+      "name": "Gaslight Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a2c17d34-8f41-4e16-b236-c8196588857d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:55.170Z"
+    },
+    {
+      "id": "33559c88-b561-47ee-a124-7683bfc68bec",
+      "name": "Ghost Arena",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "33559c88-b561-47ee-a124-7683bfc68bec",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:55.646Z"
+    },
+    {
+      "id": "a5cf4121-2134-4ca4-bef3-3aa34d621c21",
+      "name": "Ghost Hollow",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a5cf4121-2134-4ca4-bef3-3aa34d621c21",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:56.264Z"
+    },
+    {
+      "id": "89fd83cb-1216-4177-97d0-cff7ed403363",
+      "name": "Goner's Deal",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "89fd83cb-1216-4177-97d0-cff7ed403363",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:56.941Z"
+    },
+    {
+      "id": "ce9115b2-dce7-4fe8-a9cd-4e5beeee436f",
+      "name": "Gonzo",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ce9115b2-dce7-4fe8-a9cd-4e5beeee436f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:57.608Z"
+    },
+    {
+      "id": "266c318b-0303-43b8-a6e8-e6256b419ce2",
+      "name": "Good Times Temple",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "266c318b-0303-43b8-a6e8-e6256b419ce2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:58.157Z"
+    },
+    {
+      "id": "443bdcfa-ecb3-4eb1-9f56-088cf7a82c62",
+      "name": "Gray Gardens Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "443bdcfa-ecb3-4eb1-9f56-088cf7a82c62",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:58.627Z"
+    },
+    {
+      "id": "0b21cc36-fe5d-4b73-8a7d-8edd724094fe",
+      "name": "Green Imperial Medical",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b21cc36-fe5d-4b73-8a7d-8edd724094fe",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:59.156Z"
     }
   ]
 }
