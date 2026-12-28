@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:01:46.645Z",
+  "generatedAt": "2026-12-28T13:02:03.954Z",
   "catalogTotal": 2029,
-  "enrichedCount": 100,
+  "enrichedCount": 125,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 7
+    "nearby": 9
   },
   "locations": [
     {
@@ -1571,6 +1571,393 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:01:46.464Z"
+    },
+    {
+      "id": "28d2fa5a-5a0d-4f67-8195-f0372a698328",
+      "name": "Buckets",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "28d2fa5a-5a0d-4f67-8195-f0372a698328",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:49.013Z"
+    },
+    {
+      "id": "a6836361-52d0-42c6-a284-3a60dc2bbc07",
+      "name": "Bud's Growery",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a6836361-52d0-42c6-a284-3a60dc2bbc07",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:49.542Z"
+    },
+    {
+      "id": "399b5e2a-603b-4c4e-a1f8-c86f8e00713a",
+      "name": "Bueno Ravine",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "399b5e2a-603b-4c4e-a1f8-c86f8e00713a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:50.034Z"
+    },
+    {
+      "id": "ffa208d7-3e96-4c18-8796-044fddeaaeea",
+      "name": "Bullock's Reach",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ffa208d7-3e96-4c18-8796-044fddeaaeea",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:50.512Z"
+    },
+    {
+      "id": "9d1dae65-7868-48fc-b1cd-8c2fac764f1a",
+      "name": "Burnout",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9d1dae65-7868-48fc-b1cd-8c2fac764f1a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:51.169Z"
+    },
+    {
+      "id": "eddbd197-ea2d-402b-8e26-7a5365a7dc8e",
+      "name": "Calhoun Pass Emergency Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "eddbd197-ea2d-402b-8e26-7a5365a7dc8e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:51.650Z"
+    },
+    {
+      "id": "d2cccd21-41a2-43fc-bebb-9bce14f6c59b",
+      "name": "Canard View",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d2cccd21-41a2-43fc-bebb-9bce14f6c59b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:52.154Z"
+    },
+    {
+      "id": "8c92229b-cd0c-44ed-9820-fb9b5f7a740b",
+      "name": "Carver's Ridge",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8c92229b-cd0c-44ed-9820-fb9b5f7a740b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:52.633Z"
+    },
+    {
+      "id": "6654a246-09af-4e6a-bbab-764dce07d635",
+      "name": "Chawla's Beach",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6654a246-09af-4e6a-bbab-764dce07d635",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:53.171Z"
+    },
+    {
+      "id": "d31821cb-b713-4e21-bf6f-203ce5f6c7ca",
+      "name": "Checkmate Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d31821cb-b713-4e21-bf6f-203ce5f6c7ca",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:53.972Z"
+    },
+    {
+      "id": "eac957f8-1d11-4419-8d53-2e92646f2902",
+      "name": "Clear View Emergency Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "eac957f8-1d11-4419-8d53-2e92646f2902",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:54.440Z"
+    },
+    {
+      "id": "b128be65-aaca-438c-ab34-0ea4a383fefb",
+      "name": "Cloudrest Retreat",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b128be65-aaca-438c-ab34-0ea4a383fefb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:54.957Z"
+    },
+    {
+      "id": "a43d3876-87bb-4590-917a-009e08b12deb",
+      "name": "Connor's",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a43d3876-87bb-4590-917a-009e08b12deb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:55.548Z"
+    },
+    {
+      "id": "59c19ba8-fd59-4784-8b3a-71a4cd37b1a3",
+      "name": "Consumption",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "59c19ba8-fd59-4784-8b3a-71a4cd37b1a3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:56.910Z"
+    },
+    {
+      "id": "a4d5be82-f7c6-4ca8-875e-1b719eddc180",
+      "name": "Contested Zone",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a4d5be82-f7c6-4ca8-875e-1b719eddc180",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:57.535Z"
+    },
+    {
+      "id": "451aa5c9-4ab0-4b3d-ac93-4579cbac88c2",
+      "name": "Contested Zone",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "451aa5c9-4ab0-4b3d-ac93-4579cbac88c2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:58.038Z"
+    },
+    {
+      "id": "77a6240a-ed72-4024-8026-e2ebb8a11c38",
+      "name": "Contested Zone",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "77a6240a-ed72-4024-8026-e2ebb8a11c38",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:58.617Z"
+    },
+    {
+      "id": "35cfd356-5d77-4bdd-bace-03ce59544d9f",
+      "name": "Contested Zone",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "35cfd356-5d77-4bdd-bace-03ce59544d9f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:59.096Z"
+    },
+    {
+      "id": "54a7fb84-3d4b-49ca-9b70-6f13bac89c54",
+      "name": "Covalex Distribution Centre S1DC06",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "54a7fb84-3d4b-49ca-9b70-6f13bac89c54",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:59.589Z"
+    },
+    {
+      "id": "bbd375a3-fb46-4fbb-b3cf-9cac50bc29a4",
+      "name": "Covalex Distribution Centre S4DC05",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bbd375a3-fb46-4fbb-b3cf-9cac50bc29a4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:00.091Z"
+    },
+    {
+      "id": "468347e2-99b5-4476-bb00-667f49e0770b",
+      "name": "Coven",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "468347e2-99b5-4476-bb00-667f49e0770b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:01.131Z"
+    },
+    {
+      "id": "0b839881-49a2-4974-9d59-5d37721dde6d",
+      "name": "CRU-L1 Ambitious Dream Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b839881-49a2-4974-9d59-5d37721dde6d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:01.806Z"
+    },
+    {
+      "id": "75e777cf-a055-4bc3-8ca7-602eb38be4f3",
+      "name": "CRU-L1 Ambitious Dream Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "CRU-L1 Ambitious Dream Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "75e777cf-a055-4bc3-8ca7-602eb38be4f3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:02.614Z"
+    },
+    {
+      "id": "78e502ef-98ee-4d72-8da1-5f1a150eee2d",
+      "name": "CRU-L4 Shallow Fields Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "78e502ef-98ee-4d72-8da1-5f1a150eee2d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:03.208Z"
+    },
+    {
+      "id": "8f23301d-0711-47ec-9efb-76a6d8d1c9e6",
+      "name": "CRU-L4 Shallow Fields Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "CRU-L4 Shallow Fields Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8f23301d-0711-47ec-9efb-76a6d8d1c9e6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:02:03.773Z"
     }
   ]
 }
