@@ -1,72 +1,72 @@
 {
   "schemaVersion": 1,
-  "version": "4.10.3-LIVE.13165946",
-  "generatedAt": "2026-12-27T11:08:33.803Z",
-  "commodityGeneratedAt": "2026-12-27T11:08:36.096Z",
+  "version": "5.0.0-LIVE.13486822",
+  "generatedAt": "2026-12-28T13:03:35.277Z",
+  "commodityGeneratedAt": "2026-12-28T13:03:38.470Z",
   "commodityCoverage": {
-    "commoditiesScanned": 206,
-    "resourceCommodities": 72,
-    "linkedLocations": 229,
-    "resourceLinks": 2580,
+    "commoditiesScanned": 213,
+    "resourceCommodities": 54,
+    "linkedLocations": 140,
+    "resourceLinks": 1785,
     "unmatchedLocationLinks": 0
   },
-  "enrichedGeneratedAt": "2026-12-27T11:08:33.803Z",
-  "catalogTotal": 2017,
-  "enrichedCount": 2033,
+  "enrichedGeneratedAt": "2026-12-28T13:03:35.277Z",
+  "catalogTotal": 2029,
+  "enrichedCount": 250,
   "coverage": {
-    "missions": 6,
+    "missions": 0,
     "resources": 0,
-    "nearby": 247
+    "nearby": 10
   },
   "counts": {
-    "resourceAssociationsOnly": 228,
-    "verifiedOperationalExcludingCommodityAssociations": 32,
-    "total": 2017,
-    "consulted": 2017,
-    "curated": 46,
-    "withMissions": 6,
-    "withResources": 233,
-    "withNearby": 247,
+    "resourceAssociationsOnly": 139,
+    "verifiedOperationalExcludingCommodityAssociations": 26,
+    "total": 2029,
+    "consulted": 250,
+    "curated": 47,
+    "withMissions": 0,
+    "withResources": 144,
+    "withNearby": 10,
     "withServices": 10,
     "withPve": 16,
     "withPvp": 0,
     "withLoot": 16,
-    "withSources": 2017,
+    "withSources": 2029,
     "withWeapons": 12,
     "withTrade": 0,
     "withHazards": 16,
-    "actionable": 260,
-    "geographicOnly": 1757
+    "actionable": 165,
+    "geographicOnly": 1864
   },
   "systems": {
     "Nyx System": {
-      "total": 482,
-      "actionable": 11,
-      "geographicOnly": 471
+      "total": 481,
+      "actionable": 5,
+      "geographicOnly": 476
     },
     "Pyro System": {
-      "total": 586,
-      "actionable": 136,
-      "geographicOnly": 450
+      "total": 585,
+      "actionable": 47,
+      "geographicOnly": 538
     },
     "Stanton System": {
-      "total": 949,
+      "total": 963,
       "actionable": 113,
-      "geographicOnly": 836
+      "geographicOnly": 850
     }
   },
   "researchSummary": {
-    "total": 1390,
+    "total": 1404,
     "hathor": 0,
     "stations": 473,
-    "withoutPvp": 1390
+    "withoutPvp": 1404
   },
-  "seedOnlyResearchTotal": 12,
+  "seedOnlyResearchTotal": 11,
   "seedOnlyCounts": {
-    "total": 12,
+    "total": 11,
     "withTacticalIntel": 1,
     "withLoot": 0,
     "withServices": 10
   },
-  "qualityGeneratedAt": "2026-12-27T11:08:36.229Z"
+  "qualityGeneratedAt": "2026-12-28T13:03:38.587Z"
 }
