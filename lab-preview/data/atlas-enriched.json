@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:01:29.076Z",
+  "generatedAt": "2026-12-28T13:01:46.645Z",
   "catalogTotal": 2029,
-  "enrichedCount": 75,
+  "enrichedCount": 100,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 6
+    "nearby": 7
   },
   "locations": [
     {
@@ -1185,6 +1185,392 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:01:28.895Z"
+    },
+    {
+      "id": "6ee3934b-0825-4496-94a9-cc1dd0c194dd",
+      "name": "Area11",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6ee3934b-0825-4496-94a9-cc1dd0c194dd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:31.282Z"
+    },
+    {
+      "id": "3425cfc9-15c2-4b35-8618-f6d982dff521",
+      "name": "Area17",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3425cfc9-15c2-4b35-8618-f6d982dff521",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:31.789Z"
+    },
+    {
+      "id": "c6535844-c615-494e-9dc1-c2d0c6e7190a",
+      "name": "Area18",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "Bevic Convention Center",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Empire Health Services Medstation",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c6535844-c615-494e-9dc1-c2d0c6e7190a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:32.383Z"
+    },
+    {
+      "id": "8c154143-04eb-4ef6-b159-e3f702bf0606",
+      "name": "Area20",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8c154143-04eb-4ef6-b159-e3f702bf0606",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:32.901Z"
+    },
+    {
+      "id": "0e9953a5-1106-4032-b27c-da83ff91b511",
+      "name": "Arid Reach",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0e9953a5-1106-4032-b27c-da83ff91b511",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:33.345Z"
+    },
+    {
+      "id": "665c50b2-8aaa-431a-a6ef-efbd1362b0bf",
+      "name": "Ashburn Channel Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "665c50b2-8aaa-431a-a6ef-efbd1362b0bf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:34.041Z"
+    },
+    {
+      "id": "8d7e2b47-d27b-4e0d-9760-7bb502ae02e1",
+      "name": "Ashland",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8d7e2b47-d27b-4e0d-9760-7bb502ae02e1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:34.697Z"
+    },
+    {
+      "id": "9534cf5f-16fc-44de-a48a-13619a8a2734",
+      "name": "Aston Ridge Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9534cf5f-16fc-44de-a48a-13619a8a2734",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:35.174Z"
+    },
+    {
+      "id": "36b54755-ecdf-45bc-9970-d976064dc5a8",
+      "name": "Astor's Clearing",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "36b54755-ecdf-45bc-9970-d976064dc5a8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:35.648Z"
+    },
+    {
+      "id": "516536b1-217e-4444-884f-2362f465a394",
+      "name": "Attritus OLP",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "516536b1-217e-4444-884f-2362f465a394",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:36.440Z"
+    },
+    {
+      "id": "a6e6d91f-e36a-4fae-a0e9-f422d4388a77",
+      "name": "Attritus PAF-I",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a6e6d91f-e36a-4fae-a0e9-f422d4388a77",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:37.918Z"
+    },
+    {
+      "id": "487c2c31-9525-45f0-a7d5-4e994caed45b",
+      "name": "Attritus PAF-II",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "487c2c31-9525-45f0-a7d5-4e994caed45b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:38.443Z"
+    },
+    {
+      "id": "da9bd4ad-80eb-4553-a14a-3a94ba0768fd",
+      "name": "Attritus PAF-III",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "da9bd4ad-80eb-4553-a14a-3a94ba0768fd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:38.978Z"
+    },
+    {
+      "id": "a5473302-e063-4c25-a932-b54c47042955",
+      "name": "Baijini Point Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a5473302-e063-4c25-a932-b54c47042955",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:39.422Z"
+    },
+    {
+      "id": "f7eb7480-3f53-46e5-a74c-4c111dae61b7",
+      "name": "Balto's Blind",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f7eb7480-3f53-46e5-a74c-4c111dae61b7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:39.876Z"
+    },
+    {
+      "id": "1c200c1c-61ee-42bc-8f64-7f839001789f",
+      "name": "Barton Flats Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1c200c1c-61ee-42bc-8f64-7f839001789f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:41.238Z"
+    },
+    {
+      "id": "7c4c08ad-64ea-4b3e-919f-6e307e4b5d0a",
+      "name": "Benson Mining Outpost",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7c4c08ad-64ea-4b3e-919f-6e307e4b5d0a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:41.929Z"
+    },
+    {
+      "id": "a62a39e5-a7a6-4e2d-972e-0a3f802798f4",
+      "name": "Blackrock Exchange",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a62a39e5-a7a6-4e2d-972e-0a3f802798f4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:42.407Z"
+    },
+    {
+      "id": "748ccd9f-7b66-439d-a053-f237fc43e666",
+      "name": "Blighter's Run",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "748ccd9f-7b66-439d-a053-f237fc43e666",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:42.848Z"
+    },
+    {
+      "id": "f5ff5490-698b-48f1-b045-2b9d0ac92b78",
+      "name": "Boondoggle",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f5ff5490-698b-48f1-b045-2b9d0ac92b78",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:43.330Z"
+    },
+    {
+      "id": "ca3d7cbd-30d4-40b3-bc4f-ff13ea9b8a9b",
+      "name": "Bountiful Harvest Hydroponics",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ca3d7cbd-30d4-40b3-bc4f-ff13ea9b8a9b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:43.885Z"
+    },
+    {
+      "id": "20049797-8919-4e2e-875b-e2d7b7b54dd8",
+      "name": "Brentworth Care Center",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "20049797-8919-4e2e-875b-e2d7b7b54dd8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:44.314Z"
+    },
+    {
+      "id": "9cbe6717-5f67-4774-bed6-0150e7c1b97d",
+      "name": "Brio's Breaker Yard",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9cbe6717-5f67-4774-bed6-0150e7c1b97d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:44.896Z"
+    },
+    {
+      "id": "e49f4dbb-b70a-4319-a1a2-1572ce94b0db",
+      "name": "Broken Patch",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e49f4dbb-b70a-4319-a1a2-1572ce94b0db",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:45.766Z"
+    },
+    {
+      "id": "295888cc-d3b5-43ab-80c0-ea5ccc418c5b",
+      "name": "Brushwood",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "295888cc-d3b5-43ab-80c0-ea5ccc418c5b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:46.464Z"
     }
   ]
 }
