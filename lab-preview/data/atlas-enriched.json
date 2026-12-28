@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:01:08.149Z",
+  "generatedAt": "2026-12-28T13:01:29.076Z",
   "catalogTotal": 2029,
-  "enrichedCount": 50,
+  "enrichedCount": 75,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -810,6 +810,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:01:07.968Z"
+    },
+    {
+      "id": "3f61f287-7733-4e8e-85a7-37dbad6aac9f",
+      "name": "ArcCorp Processing Center 115",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3f61f287-7733-4e8e-85a7-37dbad6aac9f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:11.422Z"
+    },
+    {
+      "id": "22e765be-346f-4c1a-b1b7-8174c2f858bf",
+      "name": "ArcCorp Processing Center 123",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "22e765be-346f-4c1a-b1b7-8174c2f858bf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:12.331Z"
+    },
+    {
+      "id": "d33756f0-ea94-4175-953c-284be13695d7",
+      "name": "ArcCorp Security Post 011",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d33756f0-ea94-4175-953c-284be13695d7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:12.915Z"
+    },
+    {
+      "id": "65e5479f-29cb-4439-b683-d47af7b69ac2",
+      "name": "ArcCorp Security Post 017",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "65e5479f-29cb-4439-b683-d47af7b69ac2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:13.678Z"
+    },
+    {
+      "id": "1ee369c1-53e4-4e23-8e93-179a93cf4382",
+      "name": "ArcCorp Security Post 024",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1ee369c1-53e4-4e23-8e93-179a93cf4382",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:14.399Z"
+    },
+    {
+      "id": "7987fd14-5a84-482e-b963-3fd8e49f33f2",
+      "name": "ArcCorp Security Post 029",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7987fd14-5a84-482e-b963-3fd8e49f33f2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:15.454Z"
+    },
+    {
+      "id": "aeb0f0b0-02df-492f-94bf-0262ae32cb49",
+      "name": "ArcCorp Security Post 033",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "aeb0f0b0-02df-492f-94bf-0262ae32cb49",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:17.308Z"
+    },
+    {
+      "id": "377b002c-35d9-4284-8678-1f361a4abd8a",
+      "name": "ArcCorp Security Post 038",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "377b002c-35d9-4284-8678-1f361a4abd8a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:17.775Z"
+    },
+    {
+      "id": "955f80d7-086a-4598-819f-fa4244c01b22",
+      "name": "ArcCorp Security Post 042",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "955f80d7-086a-4598-819f-fa4244c01b22",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:18.315Z"
+    },
+    {
+      "id": "35449c82-e8eb-4953-ba0a-689ca7ca01d3",
+      "name": "ArcCorp Security Post 045",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "35449c82-e8eb-4953-ba0a-689ca7ca01d3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:18.926Z"
+    },
+    {
+      "id": "d686f845-4044-4dba-99e3-5a3922442219",
+      "name": "ArcCorp Security Post 052",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d686f845-4044-4dba-99e3-5a3922442219",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:19.422Z"
+    },
+    {
+      "id": "3dafc5ff-7f06-4883-aa73-f438a0be79a7",
+      "name": "ArcCorp Security Post 059",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3dafc5ff-7f06-4883-aa73-f438a0be79a7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:20.022Z"
+    },
+    {
+      "id": "329e7f45-f80d-4804-8adc-a00b28a07152",
+      "name": "ArcCorp Security Post 060",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "329e7f45-f80d-4804-8adc-a00b28a07152",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:20.491Z"
+    },
+    {
+      "id": "2716131f-2cab-4ec8-8bfe-87465872beb0",
+      "name": "ArcCorp Security Post 066",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2716131f-2cab-4ec8-8bfe-87465872beb0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:21.111Z"
+    },
+    {
+      "id": "2f234d34-4dc5-4064-beb5-c176353fb5ea",
+      "name": "ArcCorp Security Post 074",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2f234d34-4dc5-4064-beb5-c176353fb5ea",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:21.824Z"
+    },
+    {
+      "id": "6461cfd2-3ce6-41c9-b1bf-e3b721ae5f17",
+      "name": "ArcCorp Security Post 078",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6461cfd2-3ce6-41c9-b1bf-e3b721ae5f17",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:22.403Z"
+    },
+    {
+      "id": "9a07ea6b-db73-4ee9-8b6b-57bee9da1ceb",
+      "name": "ArcCorp Security Post 087",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9a07ea6b-db73-4ee9-8b6b-57bee9da1ceb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:22.875Z"
+    },
+    {
+      "id": "847e7e9b-20f6-4cc6-8084-d000d8b87e0d",
+      "name": "ArcCorp Security Post 089",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "847e7e9b-20f6-4cc6-8084-d000d8b87e0d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:23.535Z"
+    },
+    {
+      "id": "a0c9be46-35d8-4e33-a8e9-af6ca39a15a9",
+      "name": "ArcCorp Security Post 092",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a0c9be46-35d8-4e33-a8e9-af6ca39a15a9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:24.821Z"
+    },
+    {
+      "id": "d0b45556-9bf0-4f3d-b60b-4eed7f2d8084",
+      "name": "ArcCorp Security Post 094",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d0b45556-9bf0-4f3d-b60b-4eed7f2d8084",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:25.521Z"
+    },
+    {
+      "id": "6acd8b53-d96a-4084-90bc-ff74c96e34b4",
+      "name": "ArcCorp Security Post 101",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6acd8b53-d96a-4084-90bc-ff74c96e34b4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:25.979Z"
+    },
+    {
+      "id": "5f0d87d4-186c-4520-943c-a49841cfdb93",
+      "name": "ArcCorp Security Post 108",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5f0d87d4-186c-4520-943c-a49841cfdb93",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:26.563Z"
+    },
+    {
+      "id": "6cd97ac3-2940-40bb-8ee3-399a8b9a98a6",
+      "name": "ArcCorp Security Post 111",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6cd97ac3-2940-40bb-8ee3-399a8b9a98a6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:27.538Z"
+    },
+    {
+      "id": "c5b38575-a40a-49f6-a04c-701c4093ec5b",
+      "name": "Area04",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c5b38575-a40a-49f6-a04c-701c4093ec5b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:28.314Z"
+    },
+    {
+      "id": "6bf52a58-f396-48f7-8e66-c4c92ca6bdfb",
+      "name": "Area06",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6bf52a58-f396-48f7-8e66-c4c92ca6bdfb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-28T13:01:28.895Z"
     }
   ]
 }
