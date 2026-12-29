@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:03:35.277Z",
+  "generatedAt": "2026-12-29T12:28:13.590Z",
   "catalogTotal": 2029,
-  "enrichedCount": 250,
+  "enrichedCount": 275,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 10
+    "nearby": 13
   },
   "locations": [
     {
@@ -3839,6 +3839,399 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-28T13:03:35.097Z"
+    },
+    {
+      "id": "cde1a437-d781-4875-ae7c-51b144cff6e4",
+      "name": "HDSF-Barnabas",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "cde1a437-d781-4875-ae7c-51b144cff6e4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:51.516Z"
+    },
+    {
+      "id": "44da89c1-91fb-4e7e-aa1e-88bd66fd7752",
+      "name": "HDSF-Breckinridge",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "44da89c1-91fb-4e7e-aa1e-88bd66fd7752",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:52.780Z"
+    },
+    {
+      "id": "b7c63d48-3596-4378-8a65-13686c71d84c",
+      "name": "HDSF-Colfax",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b7c63d48-3596-4378-8a65-13686c71d84c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:53.255Z"
+    },
+    {
+      "id": "db55791b-9270-4f0f-a8a1-40bd283a16b7",
+      "name": "HDSF-Damaris",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "db55791b-9270-4f0f-a8a1-40bd283a16b7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:53.808Z"
+    },
+    {
+      "id": "177f4eb1-b899-44d6-8743-4b526f56b203",
+      "name": "HDSF-Elbridge",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "177f4eb1-b899-44d6-8743-4b526f56b203",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:54.454Z"
+    },
+    {
+      "id": "51d2581f-443c-4c68-9a52-1bbf8eedf0f1",
+      "name": "HDSF-Hendricks",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "51d2581f-443c-4c68-9a52-1bbf8eedf0f1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:55.763Z"
+    },
+    {
+      "id": "2cc9cf86-d39b-474d-b3eb-6d0c6d30b261",
+      "name": "HDSF-Hiram",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2cc9cf86-d39b-474d-b3eb-6d0c6d30b261",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:56.605Z"
+    },
+    {
+      "id": "8fff58dd-5111-43ca-8c75-9f3d591c75e0",
+      "name": "HDSF-Hobart",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8fff58dd-5111-43ca-8c75-9f3d591c75e0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:57.347Z"
+    },
+    {
+      "id": "e8b60cbd-7510-48e8-ac01-6e87d0c38740",
+      "name": "HDSF-Ishmael",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e8b60cbd-7510-48e8-ac01-6e87d0c38740",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:58.101Z"
+    },
+    {
+      "id": "07d5295d-aa44-453b-87e6-261aedbe8466",
+      "name": "HDSF-Millerand",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "07d5295d-aa44-453b-87e6-261aedbe8466",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:58.684Z"
+    },
+    {
+      "id": "28b61839-2a27-4ab5-9633-430149a6a116",
+      "name": "HDSF-Rufus",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "28b61839-2a27-4ab5-9633-430149a6a116",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:27:59.517Z"
+    },
+    {
+      "id": "ed85a167-c2da-4b7e-a71a-e0aa7a6a7aa0",
+      "name": "HDSF-Sherman",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ed85a167-c2da-4b7e-a71a-e0aa7a6a7aa0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:00.479Z"
+    },
+    {
+      "id": "39f4e5b1-657b-4d91-aa09-46dedc54f536",
+      "name": "HDSF-Tamar",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "39f4e5b1-657b-4d91-aa09-46dedc54f536",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:01.960Z"
+    },
+    {
+      "id": "f92ed1a6-d451-4706-9da3-5e6449b941a5",
+      "name": "HDSF-Tompkins",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f92ed1a6-d451-4706-9da3-5e6449b941a5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:02.647Z"
+    },
+    {
+      "id": "a3d894f3-1660-463c-8244-571dd5daf8d6",
+      "name": "HDSF-Zacharias",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a3d894f3-1660-463c-8244-571dd5daf8d6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:03.139Z"
+    },
+    {
+      "id": "0b07f5ab-f4d6-471c-af52-8c3b13344a61",
+      "name": "Hela's Regret",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b07f5ab-f4d6-471c-af52-8c3b13344a61",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:03.974Z"
+    },
+    {
+      "id": "6646c7d4-8922-415e-a099-66bbc3baf4bd",
+      "name": "Hickes Research Outpost",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6646c7d4-8922-415e-a099-66bbc3baf4bd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:04.886Z"
+    },
+    {
+      "id": "dce44638-7b10-423e-8fe3-1e81b26aa0d0",
+      "name": "Hospice",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dce44638-7b10-423e-8fe3-1e81b26aa0d0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:05.439Z"
+    },
+    {
+      "id": "ce406a9d-5363-4ee7-99fd-d8a6fef4e250",
+      "name": "Humboldt Mines",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ce406a9d-5363-4ee7-99fd-d8a6fef4e250",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:06.050Z"
+    },
+    {
+      "id": "ac4203e9-77c5-470c-bd56-3c4743f52ad8",
+      "name": "HUR-L1 Green Glade Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ac4203e9-77c5-470c-bd56-3c4743f52ad8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:06.535Z"
+    },
+    {
+      "id": "689ff011-e2e9-4f6e-b5a3-7cea4bbc86c7",
+      "name": "HUR-L1 Green Glade Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "HUR-L1 Green Glade Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "689ff011-e2e9-4f6e-b5a3-7cea4bbc86c7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:07.261Z"
+    },
+    {
+      "id": "4bb83d1e-3a21-481b-ae40-c52460d59932",
+      "name": "HUR-L2 Faithful Dream Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4bb83d1e-3a21-481b-ae40-c52460d59932",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:08.656Z"
+    },
+    {
+      "id": "81e3150a-9c12-4715-85d4-afd6da69b8f0",
+      "name": "HUR-L2 Faithful Dream Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "HUR-L2 Faithful Dream Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "81e3150a-9c12-4715-85d4-afd6da69b8f0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:09.608Z"
+    },
+    {
+      "id": "cc334726-44c2-4688-b4e3-cc4123032b86",
+      "name": "HUR-L3 Thundering Express Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "cc334726-44c2-4688-b4e3-cc4123032b86",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:10.653Z"
+    },
+    {
+      "id": "de5f2d1d-78e5-4273-8028-c06690c03685",
+      "name": "HUR-L3 Thundering Express Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "HUR-L3 Thundering Express Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "de5f2d1d-78e5-4273-8028-c06690c03685",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:13.409Z"
     }
   ]
 }
