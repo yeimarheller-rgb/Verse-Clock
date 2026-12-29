@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-29T12:31:00.352Z",
+  "generatedAt": "2026-12-29T12:31:31.246Z",
   "catalogTotal": 2029,
-  "enrichedCount": 475,
+  "enrichedCount": 500,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -7296,6 +7296,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-29T12:31:00.172Z"
+    },
+    {
+      "id": "4ea3e912-e04e-40cb-83e9-d992dc571aa5",
+      "name": "Onyx Facility S3B3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4ea3e912-e04e-40cb-83e9-d992dc571aa5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:02.354Z"
+    },
+    {
+      "id": "9990ac77-c300-47ab-80ba-89f2d32a4fa1",
+      "name": "Onyx Facility S3B4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9990ac77-c300-47ab-80ba-89f2d32a4fa1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:03.030Z"
+    },
+    {
+      "id": "294e4d2e-1e5d-4255-96a6-b35daad96613",
+      "name": "Onyx Facility S3B5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "294e4d2e-1e5d-4255-96a6-b35daad96613",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:03.952Z"
+    },
+    {
+      "id": "00e7f077-e8c8-4775-afeb-e4921c4da7c0",
+      "name": "Onyx Facility S3B6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "00e7f077-e8c8-4775-afeb-e4921c4da7c0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:05.381Z"
+    },
+    {
+      "id": "070dbfd6-da9a-42f0-9900-1b04e4899bd9",
+      "name": "Onyx Facility S3B7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "070dbfd6-da9a-42f0-9900-1b04e4899bd9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:08.792Z"
+    },
+    {
+      "id": "4b8a930f-719d-49eb-b134-356b2ff70040",
+      "name": "Onyx Facility S3B8",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4b8a930f-719d-49eb-b134-356b2ff70040",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:10.575Z"
+    },
+    {
+      "id": "c2c4f9cf-e4bd-42f2-8998-a349fda30973",
+      "name": "Onyx Facility S3B9",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c2c4f9cf-e4bd-42f2-8998-a349fda30973",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:11.492Z"
+    },
+    {
+      "id": "4f188a3d-ac10-45d4-a387-60559c2330cd",
+      "name": "Onyx Facility S4A1",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4f188a3d-ac10-45d4-a387-60559c2330cd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:12.867Z"
+    },
+    {
+      "id": "4f2c53bb-80f2-4921-91ea-44aa56941854",
+      "name": "Onyx Facility S4A10",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4f2c53bb-80f2-4921-91ea-44aa56941854",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:13.541Z"
+    },
+    {
+      "id": "18c4058a-d9f5-4975-9329-13c7297f41cb",
+      "name": "Onyx Facility S4A2",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "18c4058a-d9f5-4975-9329-13c7297f41cb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:14.226Z"
+    },
+    {
+      "id": "dc588854-f332-464d-bd39-7774c8af68e8",
+      "name": "Onyx Facility S4A3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dc588854-f332-464d-bd39-7774c8af68e8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:15.122Z"
+    },
+    {
+      "id": "aa281ef2-fb54-4f56-bd2e-2b09b8a38e50",
+      "name": "Onyx Facility S4A4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "aa281ef2-fb54-4f56-bd2e-2b09b8a38e50",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:15.792Z"
+    },
+    {
+      "id": "0db72374-c285-4f75-86cb-e7acf6ce1eb6",
+      "name": "Onyx Facility S4A5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0db72374-c285-4f75-86cb-e7acf6ce1eb6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:16.801Z"
+    },
+    {
+      "id": "c47ef82c-689e-40f0-a459-06558e2e58af",
+      "name": "Onyx Facility S4A6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c47ef82c-689e-40f0-a459-06558e2e58af",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:17.305Z"
+    },
+    {
+      "id": "fb66b5be-8316-4f9a-a9a7-b6e77a39719d",
+      "name": "Onyx Facility S4A7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fb66b5be-8316-4f9a-a9a7-b6e77a39719d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:20.071Z"
+    },
+    {
+      "id": "f0f50cee-b916-4182-8a8e-ef409c6d00f3",
+      "name": "Onyx Facility S4A8",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f0f50cee-b916-4182-8a8e-ef409c6d00f3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:20.903Z"
+    },
+    {
+      "id": "19af47d0-4c0d-469d-9ee6-a0a3f25b7be5",
+      "name": "Onyx Facility S4A9",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "19af47d0-4c0d-469d-9ee6-a0a3f25b7be5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:21.372Z"
+    },
+    {
+      "id": "f7c2c82d-87c3-4e37-a12c-36a750d18816",
+      "name": "Onyx Facility S4B1",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f7c2c82d-87c3-4e37-a12c-36a750d18816",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:22.236Z"
+    },
+    {
+      "id": "179a95ba-429a-4e3b-93da-017aeaa71a2b",
+      "name": "Onyx Facility S4B10",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "179a95ba-429a-4e3b-93da-017aeaa71a2b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:24.403Z"
+    },
+    {
+      "id": "f206fc67-1e72-48cc-8fc6-d010bc266a5b",
+      "name": "Onyx Facility S4B2",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f206fc67-1e72-48cc-8fc6-d010bc266a5b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:25.730Z"
+    },
+    {
+      "id": "e4e76054-a914-46ec-b00d-30a8d5d31de9",
+      "name": "Onyx Facility S4B3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e4e76054-a914-46ec-b00d-30a8d5d31de9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:27.904Z"
+    },
+    {
+      "id": "426de01d-6d56-4f73-8d1d-4cf020e6d35b",
+      "name": "Onyx Facility S4B4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "426de01d-6d56-4f73-8d1d-4cf020e6d35b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:28.947Z"
+    },
+    {
+      "id": "b3b89a31-fb76-413e-b9ea-4a6963d59788",
+      "name": "Onyx Facility S4B5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b3b89a31-fb76-413e-b9ea-4a6963d59788",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:29.626Z"
+    },
+    {
+      "id": "f1a96149-d0ba-4dce-895c-1c1240283cbd",
+      "name": "Onyx Facility S4B6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f1a96149-d0ba-4dce-895c-1c1240283cbd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:30.391Z"
+    },
+    {
+      "id": "c33df615-d78d-4ed8-a6a7-8d123553de29",
+      "name": "Onyx Facility S4B7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c33df615-d78d-4ed8-a6a7-8d123553de29",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:31:31.065Z"
     }
   ]
 }
