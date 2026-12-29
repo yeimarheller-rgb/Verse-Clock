@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-29T12:29:31.663Z",
+  "generatedAt": "2026-12-29T12:29:55.865Z",
   "catalogTotal": 2029,
-  "enrichedCount": 375,
+  "enrichedCount": 400,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 21
+    "nearby": 22
   },
   "locations": [
     {
@@ -5780,6 +5780,397 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-29T12:29:31.483Z"
+    },
+    {
+      "id": "4041bb5e-6cf4-407e-adda-b4d6aba171e0",
+      "name": "MT SecurityCenter PLM-9YW-Q",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4041bb5e-6cf4-407e-adda-b4d6aba171e0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:33.904Z"
+    },
+    {
+      "id": "560bb0b7-1376-4794-8098-21a794909560",
+      "name": "MT SecurityCenter SLP-VC3-W",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "560bb0b7-1376-4794-8098-21a794909560",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:34.507Z"
+    },
+    {
+      "id": "26313e39-d8a9-4f58-b9a9-7f34218db0b9",
+      "name": "MT SecurityCenter UDB-Z4W-2",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "26313e39-d8a9-4f58-b9a9-7f34218db0b9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:35.139Z"
+    },
+    {
+      "id": "f125a6ab-751e-4396-b675-00d35487d795",
+      "name": "MT SecurityCenter VD9-87R-P",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f125a6ab-751e-4396-b675-00d35487d795",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:36.283Z"
+    },
+    {
+      "id": "bc59bba2-0371-40b3-97ee-e3ed9f228a29",
+      "name": "MT SecurityCenter XGT-33W-7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bc59bba2-0371-40b3-97ee-e3ed9f228a29",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:38.123Z"
+    },
+    {
+      "id": "1f404a21-8daf-44c0-befa-26c71113c7a6",
+      "name": "Nakamura Valley Aid Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1f404a21-8daf-44c0-befa-26c71113c7a6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:38.996Z"
+    },
+    {
+      "id": "e386e0b4-58a0-4141-b112-f99bf801a430",
+      "name": "Narena's Rest",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e386e0b4-58a0-4141-b112-f99bf801a430",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:39.534Z"
+    },
+    {
+      "id": "7fccba09-4fa8-4038-a056-cff8d8244e47",
+      "name": "Nevermind",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7fccba09-4fa8-4038-a056-cff8d8244e47",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:40.143Z"
+    },
+    {
+      "id": "122e8057-831d-4517-a23b-0eb8382b90a2",
+      "name": "New Babbage",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "Brentworth Care Center",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Tobin Center",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        },
+        {
+          "name": "Vision Center",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "122e8057-831d-4517-a23b-0eb8382b90a2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:40.711Z"
+    },
+    {
+      "id": "283c2048-b815-4222-976f-c7ca5f4c7643",
+      "name": "NT-999-XV",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "283c2048-b815-4222-976f-c7ca5f4c7643",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:41.453Z"
+    },
+    {
+      "id": "2e992d23-b942-41db-9c6f-b6dd2a996a67",
+      "name": "NT-999-XV",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2e992d23-b942-41db-9c6f-b6dd2a996a67",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:42.176Z"
+    },
+    {
+      "id": "56cd5c8b-ea2a-408d-8eb6-796106619466",
+      "name": "NT-999-XVI",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "56cd5c8b-ea2a-408d-8eb6-796106619466",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:43.556Z"
+    },
+    {
+      "id": "d7c5c0cc-f037-4fcc-9021-c70dc72dcb09",
+      "name": "NT-999-XX",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d7c5c0cc-f037-4fcc-9021-c70dc72dcb09",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:44.961Z"
+    },
+    {
+      "id": "b53701f2-daf7-4c84-a485-be558d55cf98",
+      "name": "NT-999-XXII",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b53701f2-daf7-4c84-a485-be558d55cf98",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:45.702Z"
+    },
+    {
+      "id": "c7e21380-93e0-4ada-ac91-9684bd94d313",
+      "name": "Nuen Waste Management",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c7e21380-93e0-4ada-ac91-9684bd94d313",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:46.391Z"
+    },
+    {
+      "id": "0831d1b8-59a8-4d16-88a0-a2de594dcbdd",
+      "name": "Nuiqsut Emergency Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0831d1b8-59a8-4d16-88a0-a2de594dcbdd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:47.197Z"
+    },
+    {
+      "id": "9e80238d-7dc5-46eb-a486-1f6bc3e7d2ed",
+      "name": "Nyx Gateway Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9e80238d-7dc5-46eb-a486-1f6bc3e7d2ed",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:47.917Z"
+    },
+    {
+      "id": "7f49298c-f12e-4a18-b747-875848d6c112",
+      "name": "Onyx Facility S1A1",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7f49298c-f12e-4a18-b747-875848d6c112",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:48.507Z"
+    },
+    {
+      "id": "0215cb1c-0baa-4930-877b-5d6d446fe9da",
+      "name": "Onyx Facility S1A10",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0215cb1c-0baa-4930-877b-5d6d446fe9da",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:49.610Z"
+    },
+    {
+      "id": "48ad1f73-1d61-4496-b105-076bc2f3d766",
+      "name": "Onyx Facility S1A2",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "48ad1f73-1d61-4496-b105-076bc2f3d766",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:51.083Z"
+    },
+    {
+      "id": "b2785254-c91e-4f05-bb52-42a2ea53492a",
+      "name": "Onyx Facility S1A3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b2785254-c91e-4f05-bb52-42a2ea53492a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:51.697Z"
+    },
+    {
+      "id": "b3f96e49-abc1-4d31-97de-067865e85bdc",
+      "name": "Onyx Facility S1A4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b3f96e49-abc1-4d31-97de-067865e85bdc",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:53.611Z"
+    },
+    {
+      "id": "6ad85809-c654-4b43-9eac-8f55609c4f1c",
+      "name": "Onyx Facility S1A5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6ad85809-c654-4b43-9eac-8f55609c4f1c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:54.272Z"
+    },
+    {
+      "id": "42cae6b1-7db7-4977-99fa-17ada8fb5729",
+      "name": "Onyx Facility S1A6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "42cae6b1-7db7-4977-99fa-17ada8fb5729",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:55.170Z"
+    },
+    {
+      "id": "e5e4bf0d-3c05-457c-8b6a-9b7470642167",
+      "name": "Onyx Facility S1A7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e5e4bf0d-3c05-457c-8b6a-9b7470642167",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:55.685Z"
     }
   ]
 }
