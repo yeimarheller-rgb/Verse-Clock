@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-29T12:28:31.501Z",
+  "generatedAt": "2026-12-29T12:28:50.305Z",
   "catalogTotal": 2029,
-  "enrichedCount": 300,
+  "enrichedCount": 325,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 15
+    "nearby": 17
   },
   "locations": [
     {
@@ -4619,6 +4619,393 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-29T12:28:31.321Z"
+    },
+    {
+      "id": "2df99b08-e06a-43a5-a0bc-e66d5bb5f43c",
+      "name": "Lazarus Complex Phoenix-III",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2df99b08-e06a-43a5-a0bc-e66d5bb5f43c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:33.876Z"
+    },
+    {
+      "id": "f5c47a9e-0b4c-49ee-adf4-a5f65f3c3929",
+      "name": "Lazarus Complex Tithonus-I",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f5c47a9e-0b4c-49ee-adf4-a5f65f3c3929",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:34.441Z"
+    },
+    {
+      "id": "26afa18b-af55-44a5-8a19-ceb06c3f69ba",
+      "name": "Lazarus Complex Tithonus-II",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "26afa18b-af55-44a5-8a19-ceb06c3f69ba",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:34.959Z"
+    },
+    {
+      "id": "5b6422d9-4f8b-42ff-b892-1a6ac17439ad",
+      "name": "Lazarus Complex Tithonus-III",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5b6422d9-4f8b-42ff-b892-1a6ac17439ad",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:35.569Z"
+    },
+    {
+      "id": "0b57ac9e-5f4f-4321-9c23-518bbdd3cb79",
+      "name": "Lazarus Transport Hub Phoenix-I",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b57ac9e-5f4f-4321-9c23-518bbdd3cb79",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:36.533Z"
+    },
+    {
+      "id": "675489ae-e83c-4e5d-9601-61dce33f7f75",
+      "name": "Lazarus Transport Hub Phoenix-II",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "675489ae-e83c-4e5d-9601-61dce33f7f75",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:37.053Z"
+    },
+    {
+      "id": "0b615583-ceb4-4763-9e3e-2a7f1aa1c78c",
+      "name": "Lazarus Transport Hub Phoenix-III",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b615583-ceb4-4763-9e3e-2a7f1aa1c78c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:37.547Z"
+    },
+    {
+      "id": "958a1221-eb53-4a8b-b08d-4207405e84aa",
+      "name": "Lazarus Transport Hub Tithonus-I",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "958a1221-eb53-4a8b-b08d-4207405e84aa",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:38.032Z"
+    },
+    {
+      "id": "d0864e96-643f-4c55-984e-a130611fcc56",
+      "name": "Lazarus Transport Hub Tithonus-II",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d0864e96-643f-4c55-984e-a130611fcc56",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:39.010Z"
+    },
+    {
+      "id": "fe52faa3-9528-45cf-a30d-b354b7a47116",
+      "name": "Lazarus Transport Hub Tithonus-III",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fe52faa3-9528-45cf-a30d-b354b7a47116",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:39.732Z"
+    },
+    {
+      "id": "f1759f46-e3c0-4dc1-94bc-c94488b58913",
+      "name": "Lorville",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "Maria Pure of Heart",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f1759f46-e3c0-4dc1-94bc-c94488b58913",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:40.285Z"
+    },
+    {
+      "id": "38dc12d7-304d-49e8-9d87-9bf60212cfaa",
+      "name": "Lost and Found",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "38dc12d7-304d-49e8-9d87-9bf60212cfaa",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:40.781Z"
+    },
+    {
+      "id": "d5b6d2ac-d6dc-464c-a5da-7404e982dd03",
+      "name": "Loveridge Mineral Reserve",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d5b6d2ac-d6dc-464c-a5da-7404e982dd03",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:41.373Z"
+    },
+    {
+      "id": "bbc0de76-2793-4b4d-9d94-7512ce6278a8",
+      "name": "Lowdown",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bbc0de76-2793-4b4d-9d94-7512ce6278a8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:42.080Z"
+    },
+    {
+      "id": "3fbe0a2a-c042-4f96-a941-286268504576",
+      "name": "Ludlow",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3fbe0a2a-c042-4f96-a941-286268504576",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:42.765Z"
+    },
+    {
+      "id": "9eb50da4-db00-43fd-919e-3781937bc6b2",
+      "name": "Magnus Gateway Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9eb50da4-db00-43fd-919e-3781937bc6b2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:43.429Z"
+    },
+    {
+      "id": "19fc539b-3bd1-4a61-b7ac-925ab4a98b0e",
+      "name": "Mainline",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "19fc539b-3bd1-4a61-b7ac-925ab4a98b0e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:43.898Z"
+    },
+    {
+      "id": "0c026684-1360-48d4-8cac-00e2f2a3fc1b",
+      "name": "Maker's Point",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0c026684-1360-48d4-8cac-00e2f2a3fc1b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:44.602Z"
+    },
+    {
+      "id": "4a4a8455-02d4-4c4a-bb97-a47f0e006c13",
+      "name": "Maria Pure of Heart",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4a4a8455-02d4-4c4a-bb97-a47f0e006c13",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:45.097Z"
+    },
+    {
+      "id": "80c0c3b4-e3da-410f-a394-e9a5ebbb421c",
+      "name": "Megumi Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "80c0c3b4-e3da-410f-a394-e9a5ebbb421c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:46.991Z"
+    },
+    {
+      "id": "5d1a53cc-fcea-4571-8416-482295f79571",
+      "name": "Mercy Hospital",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5d1a53cc-fcea-4571-8416-482295f79571",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:47.590Z"
+    },
+    {
+      "id": "720b9776-5b37-4671-9fbb-f7d79a05847a",
+      "name": "Mercy Hospital",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "720b9776-5b37-4671-9fbb-f7d79a05847a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:48.196Z"
+    },
+    {
+      "id": "e7f2a424-66ec-41d0-8626-3d64eba09b9b",
+      "name": "MIC-L1 Shallow Frontier Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e7f2a424-66ec-41d0-8626-3d64eba09b9b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:48.773Z"
+    },
+    {
+      "id": "f4b118f8-3102-4a5c-b8ca-ff013c2f674a",
+      "name": "MIC-L1 Shallow Frontier Station",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "MIC-L1 Shallow Frontier Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f4b118f8-3102-4a5c-b8ca-ff013c2f674a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:49.621Z"
+    },
+    {
+      "id": "b89b1905-66fb-4612-bc82-5468e314e6b8",
+      "name": "MIC-L2 Long Forest Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b89b1905-66fb-4612-bc82-5468e314e6b8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:28:50.125Z"
     }
   ]
 }
