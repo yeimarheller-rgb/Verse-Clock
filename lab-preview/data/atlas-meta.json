@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-28T13:03:35.277Z",
-  "commodityGeneratedAt": "2026-12-28T13:03:38.470Z",
+  "generatedAt": "2026-12-29T12:31:31.246Z",
+  "commodityGeneratedAt": "2026-12-29T12:31:33.501Z",
   "commodityCoverage": {
     "commoditiesScanned": 213,
     "resourceCommodities": 54,
@@ -10,23 +10,23 @@
     "resourceLinks": 1785,
     "unmatchedLocationLinks": 0
   },
-  "enrichedGeneratedAt": "2026-12-28T13:03:35.277Z",
+  "enrichedGeneratedAt": "2026-12-29T12:31:31.246Z",
   "catalogTotal": 2029,
-  "enrichedCount": 250,
+  "enrichedCount": 500,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 10
+    "nearby": 22
   },
   "counts": {
     "resourceAssociationsOnly": 139,
     "verifiedOperationalExcludingCommodityAssociations": 26,
     "total": 2029,
-    "consulted": 250,
+    "consulted": 500,
     "curated": 47,
     "withMissions": 0,
     "withResources": 144,
-    "withNearby": 10,
+    "withNearby": 22,
     "withServices": 10,
     "withPve": 16,
     "withPvp": 0,
@@ -68,5 +68,5 @@
     "withLoot": 0,
     "withServices": 10
   },
-  "qualityGeneratedAt": "2026-12-28T13:03:38.587Z"
+  "qualityGeneratedAt": "2026-12-29T12:31:33.589Z"
 }
