@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-29T12:29:10.159Z",
+  "generatedAt": "2026-12-29T12:29:31.663Z",
   "catalogTotal": 2029,
-  "enrichedCount": 350,
+  "enrichedCount": 375,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -5405,6 +5405,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-29T12:29:09.979Z"
+    },
+    {
+      "id": "430b44df-7510-4ed7-a444-7d23a46840c7",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "430b44df-7510-4ed7-a444-7d23a46840c7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:12.796Z"
+    },
+    {
+      "id": "86a655fa-85c7-49e5-85ff-ed51fe4c06f5",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "86a655fa-85c7-49e5-85ff-ed51fe4c06f5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:13.766Z"
+    },
+    {
+      "id": "8349be8c-6d99-4739-9be1-983625f9b4a3",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8349be8c-6d99-4739-9be1-983625f9b4a3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:14.328Z"
+    },
+    {
+      "id": "25a4c763-e75c-4167-89b1-5b653e872cb7",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "25a4c763-e75c-4167-89b1-5b653e872cb7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:15.473Z"
+    },
+    {
+      "id": "8db480d0-7b21-4865-80ea-8537588a3976",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8db480d0-7b21-4865-80ea-8537588a3976",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:16.968Z"
+    },
+    {
+      "id": "53b8d22c-62bb-4c4e-98dc-4bb99706b45d",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "53b8d22c-62bb-4c4e-98dc-4bb99706b45d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:17.720Z"
+    },
+    {
+      "id": "0751fdb9-c6da-40c8-b924-f217c2c0c68f",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0751fdb9-c6da-40c8-b924-f217c2c0c68f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:18.450Z"
+    },
+    {
+      "id": "9f914432-1ade-4200-a0a0-21f6e42a5f80",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9f914432-1ade-4200-a0a0-21f6e42a5f80",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:18.993Z"
+    },
+    {
+      "id": "aaba55af-fde6-4b29-9708-235652524d44",
+      "name": "MT OpCenter TLI-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "aaba55af-fde6-4b29-9708-235652524d44",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:19.679Z"
+    },
+    {
+      "id": "7eb8d974-4e12-4e93-b09d-2f2de5bb1bac",
+      "name": "MT SecurityCenter 4HJ-LVE-A",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7eb8d974-4e12-4e93-b09d-2f2de5bb1bac",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:20.213Z"
+    },
+    {
+      "id": "4ca26557-f86b-4798-9a4b-e11a4c178575",
+      "name": "MT SecurityCenter 6EE-GVH-9",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4ca26557-f86b-4798-9a4b-e11a4c178575",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:21.001Z"
+    },
+    {
+      "id": "dce9f60c-3c6c-4b7d-91ae-98101ea9f232",
+      "name": "MT SecurityCenter 9PL-Q42-K",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dce9f60c-3c6c-4b7d-91ae-98101ea9f232",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:21.680Z"
+    },
+    {
+      "id": "dca1e253-10ec-458a-8370-7d8535f02193",
+      "name": "MT SecurityCenter 9WB-HV7-P",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dca1e253-10ec-458a-8370-7d8535f02193",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:22.307Z"
+    },
+    {
+      "id": "fb9a1dbf-1715-487c-8774-462deedd3251",
+      "name": "MT SecurityCenter BH5-KEH-6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fb9a1dbf-1715-487c-8774-462deedd3251",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:22.765Z"
+    },
+    {
+      "id": "d1320aa2-6044-450c-b2b5-c14880a50d4e",
+      "name": "MT SecurityCenter CTB-B3U-1",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d1320aa2-6044-450c-b2b5-c14880a50d4e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:23.298Z"
+    },
+    {
+      "id": "f16914d4-b852-454e-ad7a-b6163f64fdb9",
+      "name": "MT SecurityCenter D66-CRW-F",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f16914d4-b852-454e-ad7a-b6163f64fdb9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:23.948Z"
+    },
+    {
+      "id": "8c3a9977-1321-4dc2-b7b5-406d16af9aa3",
+      "name": "MT SecurityCenter DRC-F2S-6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8c3a9977-1321-4dc2-b7b5-406d16af9aa3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:24.739Z"
+    },
+    {
+      "id": "5438c7ed-29a1-47e4-83bb-877f818e5abd",
+      "name": "MT SecurityCenter DXC-25G-L",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5438c7ed-29a1-47e4-83bb-877f818e5abd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:25.332Z"
+    },
+    {
+      "id": "f58f266f-6a6b-4776-9285-409974d2c961",
+      "name": "MT SecurityCenter E6C-BRT-M",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f58f266f-6a6b-4776-9285-409974d2c961",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:25.813Z"
+    },
+    {
+      "id": "20ed2b0d-912e-4049-9a5f-dccfaf676f69",
+      "name": "MT SecurityCenter FQ5-URX-8",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "20ed2b0d-912e-4049-9a5f-dccfaf676f69",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:28.184Z"
+    },
+    {
+      "id": "7a1799c1-e354-4feb-840c-5d5249bec9ca",
+      "name": "MT SecurityCenter GSW-NM3-E",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7a1799c1-e354-4feb-840c-5d5249bec9ca",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:28.738Z"
+    },
+    {
+      "id": "67a9a7a0-1207-45ce-84c9-c9186e13197d",
+      "name": "MT SecurityCenter H36-YBG-R",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "67a9a7a0-1207-45ce-84c9-c9186e13197d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:29.388Z"
+    },
+    {
+      "id": "b225feca-6cf3-427f-b054-932edb24deb7",
+      "name": "MT SecurityCenter JWB-D9L-4",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b225feca-6cf3-427f-b054-932edb24deb7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:30.262Z"
+    },
+    {
+      "id": "759fbf52-a10b-4e88-89c4-e73f9a9259c0",
+      "name": "MT SecurityCenter KWS-GPZ-5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "759fbf52-a10b-4e88-89c4-e73f9a9259c0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:30.822Z"
+    },
+    {
+      "id": "5de6b519-5cbd-479c-b458-6cdabd84dbde",
+      "name": "MT SecurityCenter OEE-5RG-5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5de6b519-5cbd-479c-b458-6cdabd84dbde",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-29T12:29:31.483Z"
     }
   ]
 }
