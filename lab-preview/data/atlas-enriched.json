@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-31T12:17:37.627Z",
+  "generatedAt": "2026-12-31T12:17:53.592Z",
   "catalogTotal": 2029,
-  "enrichedCount": 650,
+  "enrichedCount": 675,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -9956,6 +9956,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-31T12:17:37.447Z"
+    },
+    {
+      "id": "ef986934-6dfe-4473-8c9a-f6d97096e22f",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ef986934-6dfe-4473-8c9a-f6d97096e22f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:39.629Z"
+    },
+    {
+      "id": "f254123a-7aef-4b72-b822-162d527160fc",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f254123a-7aef-4b72-b822-162d527160fc",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:40.350Z"
+    },
+    {
+      "id": "f9943b28-da0d-4cb5-b2b3-eaad8e77aec9",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f9943b28-da0d-4cb5-b2b3-eaad8e77aec9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:40.922Z"
+    },
+    {
+      "id": "827206a3-a815-4b44-8fe4-5bb44a6bf259",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "827206a3-a815-4b44-8fe4-5bb44a6bf259",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:41.377Z"
+    },
+    {
+      "id": "2255284a-9355-42c0-bc53-46106bcf2b10",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2255284a-9355-42c0-bc53-46106bcf2b10",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:42.076Z"
+    },
+    {
+      "id": "2302c5da-c387-4c3c-bb63-9fe245b64570",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2302c5da-c387-4c3c-bb63-9fe245b64570",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:42.541Z"
+    },
+    {
+      "id": "e9e56529-6d25-414c-9071-a85bbbaffa4f",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e9e56529-6d25-414c-9071-a85bbbaffa4f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:43.097Z"
+    },
+    {
+      "id": "835975c9-6112-4e6a-852f-a14663456ca5",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "835975c9-6112-4e6a-852f-a14663456ca5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:43.636Z"
+    },
+    {
+      "id": "5635024e-d98e-4c57-bc63-6f476f92ac8a",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5635024e-d98e-4c57-bc63-6f476f92ac8a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:44.101Z"
+    },
+    {
+      "id": "535ebd35-544c-4ae1-8507-dbebe045ea3b",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "535ebd35-544c-4ae1-8507-dbebe045ea3b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:44.615Z"
+    },
+    {
+      "id": "25468056-1a2c-488f-a8b5-b1fe760eeca9",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "25468056-1a2c-488f-a8b5-b1fe760eeca9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:45.196Z"
+    },
+    {
+      "id": "7790e2d0-e92c-4cff-b38c-2f9928a43d93",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7790e2d0-e92c-4cff-b38c-2f9928a43d93",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:45.644Z"
+    },
+    {
+      "id": "4eba1c40-2896-4718-a6b6-37ac5b3a855c",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4eba1c40-2896-4718-a6b6-37ac5b3a855c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:46.204Z"
+    },
+    {
+      "id": "e4d12b71-aa56-4fe6-a5fe-7ecb4d2721dd",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e4d12b71-aa56-4fe6-a5fe-7ecb4d2721dd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:47.122Z"
+    },
+    {
+      "id": "05ea1954-aa2f-4138-b5f1-b8788723dad2",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "05ea1954-aa2f-4138-b5f1-b8788723dad2",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:47.691Z"
+    },
+    {
+      "id": "9ff4affc-0e88-4e1d-82ea-22a9b4b33de4",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9ff4affc-0e88-4e1d-82ea-22a9b4b33de4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:48.122Z"
+    },
+    {
+      "id": "52618fbf-e992-42fc-996b-a16bc7f7734d",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "52618fbf-e992-42fc-996b-a16bc7f7734d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:48.602Z"
+    },
+    {
+      "id": "389e33ff-f08d-46e2-9282-f78fd6f624be",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "389e33ff-f08d-46e2-9282-f78fd6f624be",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:49.199Z"
+    },
+    {
+      "id": "f19dd3c8-31f8-476a-b951-971852d508e4",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f19dd3c8-31f8-476a-b951-971852d508e4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:49.678Z"
+    },
+    {
+      "id": "b0b98b06-b782-4eb0-b0b7-a2e8743c4946",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b0b98b06-b782-4eb0-b0b7-a2e8743c4946",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:50.181Z"
+    },
+    {
+      "id": "8c66a940-bfc0-4da3-ac22-3c3e133b66ea",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8c66a940-bfc0-4da3-ac22-3c3e133b66ea",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:50.961Z"
+    },
+    {
+      "id": "2ec30d8d-1281-4a84-9dac-f1a3380e16fb",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2ec30d8d-1281-4a84-9dac-f1a3380e16fb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:51.640Z"
+    },
+    {
+      "id": "5cd438f1-b7cf-4eaa-99ec-62c18b0dbc3a",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5cd438f1-b7cf-4eaa-99ec-62c18b0dbc3a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:52.335Z"
+    },
+    {
+      "id": "d9eec698-4bcf-4a8b-ba02-2b81bbe8af9b",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d9eec698-4bcf-4a8b-ba02-2b81bbe8af9b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:52.803Z"
+    },
+    {
+      "id": "2b9691a1-0092-4edd-803a-3fd13137887b",
+      "name": "QV Extraction Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2b9691a1-0092-4edd-803a-3fd13137887b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:17:53.411Z"
     }
   ]
 }
