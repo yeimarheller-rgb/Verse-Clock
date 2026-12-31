@@ -26750,17 +26750,17 @@
   ],
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-29T12:31:33.589Z",
+  "generatedAt": "2026-12-31T12:18:43.824Z",
   "definition": "Actionable includes resource associations from the commodity API, which are NOT confirmed mineable deposits or loot. verifiedOperationalExcludingCommodityAssociations excludes commodity-only evidence; it is not live server confirmation.",
   "counts": {
     "resourceAssociationsOnly": 139,
     "verifiedOperationalExcludingCommodityAssociations": 26,
     "total": 2029,
-    "consulted": 500,
+    "consulted": 750,
     "curated": 47,
     "withMissions": 0,
     "withResources": 144,
-    "withNearby": 22,
+    "withNearby": 27,
     "withServices": 10,
     "withPve": 16,
     "withPvp": 0,
@@ -26845,11 +26845,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -26869,11 +26869,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -26893,11 +26893,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -26917,11 +26917,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -26941,7 +26941,7 @@
       "parent": "People's Service Station Alpha",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -26965,7 +26965,7 @@
       "parent": "People's Service Station Delta",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -26989,7 +26989,7 @@
       "parent": "People's Service Station Lambda",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27013,7 +27013,7 @@
       "parent": "People's Service Station Theta",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27037,7 +27037,7 @@
       "parent": "Pyro Gateway",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27061,7 +27061,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27085,7 +27085,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27109,7 +27109,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27133,7 +27133,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27157,7 +27157,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27181,7 +27181,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27205,7 +27205,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27229,7 +27229,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27253,7 +27253,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27277,7 +27277,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27301,7 +27301,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27325,7 +27325,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27349,7 +27349,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27373,7 +27373,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27397,7 +27397,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27421,7 +27421,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27445,7 +27445,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27469,7 +27469,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27493,7 +27493,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27517,7 +27517,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27541,7 +27541,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27565,7 +27565,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27589,7 +27589,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27613,7 +27613,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27637,7 +27637,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27661,7 +27661,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27685,7 +27685,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27709,7 +27709,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27733,7 +27733,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27757,7 +27757,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27781,7 +27781,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27805,7 +27805,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27829,7 +27829,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27853,7 +27853,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27877,7 +27877,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27901,7 +27901,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27925,7 +27925,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27949,7 +27949,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27973,7 +27973,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -27997,7 +27997,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28021,7 +28021,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28045,7 +28045,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28069,7 +28069,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28093,7 +28093,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28117,7 +28117,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28141,7 +28141,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28165,7 +28165,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28189,7 +28189,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28213,7 +28213,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28237,7 +28237,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28261,7 +28261,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28285,7 +28285,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28309,7 +28309,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28333,7 +28333,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28357,7 +28357,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28381,7 +28381,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28405,7 +28405,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28429,7 +28429,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28453,7 +28453,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28477,7 +28477,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28501,7 +28501,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28525,7 +28525,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28549,7 +28549,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28573,7 +28573,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28597,7 +28597,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28621,7 +28621,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28645,7 +28645,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28669,7 +28669,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28693,7 +28693,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28717,7 +28717,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28741,7 +28741,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28765,7 +28765,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28789,7 +28789,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28813,7 +28813,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28837,7 +28837,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28861,7 +28861,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28885,7 +28885,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28909,7 +28909,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28933,7 +28933,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28957,7 +28957,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -28981,7 +28981,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29005,7 +29005,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29029,7 +29029,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29053,7 +29053,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29077,7 +29077,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29101,7 +29101,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29125,7 +29125,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29149,7 +29149,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29173,7 +29173,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29197,7 +29197,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29221,7 +29221,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29245,7 +29245,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29269,7 +29269,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29293,7 +29293,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29317,7 +29317,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29341,7 +29341,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29365,7 +29365,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29389,7 +29389,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29413,7 +29413,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29437,7 +29437,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29461,7 +29461,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29485,7 +29485,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29509,7 +29509,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29533,7 +29533,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29557,7 +29557,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29581,7 +29581,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29605,7 +29605,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29629,7 +29629,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29653,7 +29653,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29677,7 +29677,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29701,7 +29701,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29725,7 +29725,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29749,7 +29749,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29773,7 +29773,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29797,7 +29797,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29821,7 +29821,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29845,7 +29845,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29869,7 +29869,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29893,7 +29893,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29917,7 +29917,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29941,7 +29941,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29965,7 +29965,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -29989,7 +29989,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30013,7 +30013,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30037,7 +30037,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30061,7 +30061,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30085,7 +30085,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30109,7 +30109,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30133,7 +30133,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30157,7 +30157,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30181,7 +30181,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30205,7 +30205,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30229,7 +30229,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30253,7 +30253,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30277,7 +30277,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30301,7 +30301,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30325,7 +30325,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30349,7 +30349,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30373,7 +30373,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31457,11 +31457,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -31481,11 +31481,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -31505,11 +31505,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -31529,11 +31529,11 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -31553,7 +31553,7 @@
       "parent": "People's Service Station Alpha",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31577,7 +31577,7 @@
       "parent": "People's Service Station Delta",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31601,7 +31601,7 @@
       "parent": "People's Service Station Lambda",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31625,7 +31625,7 @@
       "parent": "People's Service Station Theta",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31683,7 +31683,7 @@
       "parent": "Pyro Gateway",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31707,7 +31707,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31731,7 +31731,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31755,7 +31755,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31779,7 +31779,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31803,7 +31803,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31827,7 +31827,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31851,7 +31851,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31875,7 +31875,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31899,7 +31899,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31923,7 +31923,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31947,7 +31947,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31971,7 +31971,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -31995,7 +31995,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32019,7 +32019,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32043,7 +32043,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32067,7 +32067,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32091,7 +32091,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32115,7 +32115,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32139,7 +32139,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32163,7 +32163,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32187,7 +32187,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32211,7 +32211,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32235,7 +32235,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32259,7 +32259,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32283,7 +32283,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32307,7 +32307,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32331,7 +32331,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32355,7 +32355,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32379,7 +32379,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32403,7 +32403,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32427,7 +32427,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32451,7 +32451,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32475,7 +32475,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32499,7 +32499,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32523,7 +32523,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32547,7 +32547,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32571,7 +32571,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32595,7 +32595,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32619,7 +32619,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32643,7 +32643,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32667,7 +32667,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32691,7 +32691,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32715,7 +32715,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32739,7 +32739,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32763,7 +32763,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32787,7 +32787,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32811,7 +32811,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32835,7 +32835,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32859,7 +32859,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32883,7 +32883,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32907,7 +32907,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32931,7 +32931,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32955,7 +32955,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -32979,7 +32979,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33003,7 +33003,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33027,7 +33027,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33051,7 +33051,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33075,7 +33075,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33099,7 +33099,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33123,7 +33123,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33147,7 +33147,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33171,7 +33171,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33195,7 +33195,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33219,7 +33219,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33243,7 +33243,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33267,7 +33267,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33291,7 +33291,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33315,7 +33315,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33339,7 +33339,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33363,7 +33363,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33387,7 +33387,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33411,7 +33411,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33435,7 +33435,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33459,7 +33459,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33483,7 +33483,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33507,7 +33507,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33531,7 +33531,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33555,7 +33555,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33579,7 +33579,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33603,7 +33603,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33627,7 +33627,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33651,7 +33651,7 @@
       "parent": "Nyx",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33675,7 +33675,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33699,7 +33699,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33723,7 +33723,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33747,7 +33747,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33771,7 +33771,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33795,7 +33795,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33819,7 +33819,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33843,7 +33843,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33867,7 +33867,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33891,7 +33891,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33915,7 +33915,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33939,7 +33939,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33963,7 +33963,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -33987,7 +33987,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34011,7 +34011,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34035,7 +34035,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34059,7 +34059,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34083,7 +34083,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34107,7 +34107,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34131,7 +34131,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34155,7 +34155,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34179,7 +34179,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34203,7 +34203,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34227,7 +34227,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34251,7 +34251,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34275,7 +34275,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34299,7 +34299,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34323,7 +34323,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34347,7 +34347,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34371,7 +34371,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34395,7 +34395,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34419,7 +34419,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34443,7 +34443,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34467,7 +34467,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34491,7 +34491,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34515,7 +34515,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34539,7 +34539,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34563,7 +34563,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34587,7 +34587,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34611,7 +34611,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34635,7 +34635,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34659,7 +34659,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34683,7 +34683,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34707,7 +34707,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34731,7 +34731,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34755,7 +34755,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34779,7 +34779,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34803,7 +34803,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34827,7 +34827,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34851,7 +34851,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34875,7 +34875,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34899,7 +34899,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34923,7 +34923,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34947,7 +34947,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34971,7 +34971,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -34995,7 +34995,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35019,7 +35019,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35043,7 +35043,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35067,7 +35067,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35091,7 +35091,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35115,7 +35115,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35139,7 +35139,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35163,7 +35163,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35187,7 +35187,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35211,7 +35211,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35235,7 +35235,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35259,7 +35259,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35283,7 +35283,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35307,7 +35307,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35331,7 +35331,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35355,7 +35355,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35379,7 +35379,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35403,7 +35403,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35427,7 +35427,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35451,7 +35451,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35475,7 +35475,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35499,7 +35499,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35523,7 +35523,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35547,7 +35547,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35571,7 +35571,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35595,7 +35595,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35619,7 +35619,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35643,7 +35643,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35667,7 +35667,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35691,7 +35691,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35715,7 +35715,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35739,7 +35739,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35763,7 +35763,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35787,7 +35787,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35811,7 +35811,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35835,7 +35835,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35859,7 +35859,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35883,7 +35883,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35907,7 +35907,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35931,7 +35931,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35955,7 +35955,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -35979,7 +35979,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36003,7 +36003,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36027,7 +36027,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36051,7 +36051,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36075,7 +36075,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36099,7 +36099,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36123,7 +36123,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36147,7 +36147,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36171,7 +36171,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36195,7 +36195,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36219,7 +36219,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36243,7 +36243,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36267,7 +36267,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36291,7 +36291,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36315,7 +36315,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36339,7 +36339,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36363,7 +36363,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -36387,7 +36387,7 @@
       "parent": "Nyx",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -45482,7 +45482,7 @@
       "parent": "Orbituary",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -45506,7 +45506,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -45530,7 +45530,7 @@
       "parent": "R R P6 L1",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -45602,7 +45602,7 @@
       "parent": "Patch City",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -46106,7 +46106,7 @@
       "parent": "Adir",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -46130,7 +46130,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52322,7 +52322,7 @@
       "parent": "Pyro I",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52346,7 +52346,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52370,7 +52370,7 @@
       "parent": "Ignis",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52394,7 +52394,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52418,7 +52418,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52442,7 +52442,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52466,7 +52466,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52490,7 +52490,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52514,7 +52514,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52538,7 +52538,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -52562,7 +52562,7 @@
       "parent": "Pyro IV",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75041,7 +75041,7 @@
       "parent": "Clio",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75065,7 +75065,7 @@
       "parent": "Clio",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75089,7 +75089,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75113,7 +75113,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75137,7 +75137,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75161,7 +75161,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75185,7 +75185,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75209,7 +75209,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75233,7 +75233,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75257,7 +75257,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75281,7 +75281,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75305,7 +75305,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75329,7 +75329,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75353,7 +75353,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75401,11 +75401,11 @@
       "parent": "Crusader",
       "type": "Settlement",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -75425,7 +75425,7 @@
       "parent": "Orison",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75449,7 +75449,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75473,7 +75473,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75497,7 +75497,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75521,7 +75521,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75545,7 +75545,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -75577,7 +75577,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75601,7 +75601,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75649,7 +75649,7 @@
       "parent": "Port Tressler",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75673,7 +75673,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75697,7 +75697,7 @@
       "parent": "Crusader",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75721,7 +75721,7 @@
       "parent": "Crusader",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -75779,7 +75779,7 @@
       "parent": "Pyro Gateway",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
