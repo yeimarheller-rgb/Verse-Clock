@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-31T12:16:20.207Z",
+  "generatedAt": "2026-12-31T12:16:35.189Z",
   "catalogTotal": 2029,
-  "enrichedCount": 525,
+  "enrichedCount": 550,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 23
+    "nearby": 27
   },
   "locations": [
     {
@@ -8057,6 +8057,405 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-31T12:16:20.027Z"
+    },
+    {
+      "id": "8ef8417d-2d3c-4172-8030-63f63b95eed4",
+      "name": "People's Service Station Alpha",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "PSS Alpha Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8ef8417d-2d3c-4172-8030-63f63b95eed4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:22.119Z"
+    },
+    {
+      "id": "4939d2da-c098-4d4c-9272-ead91cbb5fa4",
+      "name": "People's Service Station Delta",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "PSS Delta Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4939d2da-c098-4d4c-9272-ead91cbb5fa4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:22.825Z"
+    },
+    {
+      "id": "6eb6d82c-637d-4dd6-bf74-d2282983f676",
+      "name": "People's Service Station Lambda",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "PSS Lambda Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6eb6d82c-637d-4dd6-bf74-d2282983f676",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:23.490Z"
+    },
+    {
+      "id": "1af3f93e-3ef9-442d-9cb6-a633463a24e5",
+      "name": "People's Service Station Theta",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "PSS Theta Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1af3f93e-3ef9-442d-9cb6-a633463a24e5",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:24.057Z"
+    },
+    {
+      "id": "b15c830d-2be3-4df7-a721-0b28a86f64bf",
+      "name": "Picker's Field",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b15c830d-2be3-4df7-a721-0b28a86f64bf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:24.554Z"
+    },
+    {
+      "id": "45b64473-b7fb-424f-ab55-993560b0a991",
+      "name": "Point Wain Emergency Shelter",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "45b64473-b7fb-424f-ab55-993560b0a991",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:25.090Z"
+    },
+    {
+      "id": "c000ea75-90f8-49ab-9225-a5e938273dd1",
+      "name": "Port Tressler Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c000ea75-90f8-49ab-9225-a5e938273dd1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:25.597Z"
+    },
+    {
+      "id": "c6987a08-91bf-4fda-93be-62d03b344a8d",
+      "name": "PRIVATE PROPERTY",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c6987a08-91bf-4fda-93be-62d03b344a8d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:26.047Z"
+    },
+    {
+      "id": "8233ce04-4baa-424a-a1c5-9a4ee2898a7e",
+      "name": "Prophet's Peak",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8233ce04-4baa-424a-a1c5-9a4ee2898a7e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:26.528Z"
+    },
+    {
+      "id": "c5d50aca-fea4-41f5-a094-9785bc55e39c",
+      "name": "Prospect Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c5d50aca-fea4-41f5-a094-9785bc55e39c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:27.051Z"
+    },
+    {
+      "id": "8a55463e-e472-4871-833b-dc0747af7b7d",
+      "name": "Prospect Point",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8a55463e-e472-4871-833b-dc0747af7b7d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:27.773Z"
+    },
+    {
+      "id": "f903ba70-e567-4b71-9062-26c8f58dcd99",
+      "name": "Prospect Point",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f903ba70-e567-4b71-9062-26c8f58dcd99",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:28.222Z"
+    },
+    {
+      "id": "77d29b58-d764-41ca-84ee-ffe13af889ba",
+      "name": "PSS Alpha Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "77d29b58-d764-41ca-84ee-ffe13af889ba",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:28.699Z"
+    },
+    {
+      "id": "a1702d0c-bf12-46e6-894b-be39a2292d62",
+      "name": "PSS Delta Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a1702d0c-bf12-46e6-894b-be39a2292d62",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:29.317Z"
+    },
+    {
+      "id": "ee1dbdfc-7dae-4b14-b140-734169b1db08",
+      "name": "PSS Lambda Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ee1dbdfc-7dae-4b14-b140-734169b1db08",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:30.096Z"
+    },
+    {
+      "id": "78d77cdf-3db7-49ec-a147-49d9b4b0150c",
+      "name": "PSS Theta Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "78d77cdf-3db7-49ec-a147-49d9b4b0150c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:30.805Z"
+    },
+    {
+      "id": "9cb81910-1567-45e0-8ed1-d8b5a4ca5dba",
+      "name": "Pyro Gateway Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9cb81910-1567-45e0-8ed1-d8b5a4ca5dba",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:31.259Z"
+    },
+    {
+      "id": "7c46edbc-6eb5-4219-b37a-ef2a8ea3c63c",
+      "name": "Pyro Gateway Clinic",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7c46edbc-6eb5-4219-b37a-ef2a8ea3c63c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:31.678Z"
+    },
+    {
+      "id": "19e07c17-4301-4b84-93f6-7c3cfbc57dda",
+      "name": "Pyro1 Outpost Col M Mng Otlw 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "19e07c17-4301-4b84-93f6-7c3cfbc57dda",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:32.132Z"
+    },
+    {
+      "id": "9573db8c-6c35-4510-b94d-e1c38c2e81de",
+      "name": "Pyro2 M Scrpyrd 01",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9573db8c-6c35-4510-b94d-e1c38c2e81de",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:32.595Z"
+    },
+    {
+      "id": "f9ad5a00-74ed-45bf-933a-00b86445bb7a",
+      "name": "Pyro2 M Trdp 01",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f9ad5a00-74ed-45bf-933a-00b86445bb7a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:33.123Z"
+    },
+    {
+      "id": "b04f3839-5dbb-46e7-8b31-009dee6445bf",
+      "name": "Pyro2 Outpost Col M Mng Otlw 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b04f3839-5dbb-46e7-8b31-009dee6445bf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:33.584Z"
+    },
+    {
+      "id": "1cc72e48-1645-4c32-8db1-a2c5555b954f",
+      "name": "Pyro3 M Hmstd 01",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1cc72e48-1645-4c32-8db1-a2c5555b954f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:34.043Z"
+    },
+    {
+      "id": "1464330b-77f0-465d-b3a3-6ff44dcd54bf",
+      "name": "Pyro3 Outpost Col M Mng Otlw 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1464330b-77f0-465d-b3a3-6ff44dcd54bf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:34.539Z"
+    },
+    {
+      "id": "be8ed35b-74da-49ac-816c-028c4c833669",
+      "name": "Pyro3 Outpost Col M Scrp Indy 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "be8ed35b-74da-49ac-816c-028c4c833669",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:35.008Z"
     }
   ]
 }
