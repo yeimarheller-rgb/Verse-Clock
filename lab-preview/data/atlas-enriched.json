@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2026-12-31T12:16:35.189Z",
+  "generatedAt": "2026-12-31T12:16:49.444Z",
   "catalogTotal": 2029,
-  "enrichedCount": 550,
+  "enrichedCount": 575,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -8456,6 +8456,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2026-12-31T12:16:35.008Z"
+    },
+    {
+      "id": "c19a4cb9-0d72-4202-9fef-cd8be1df4326",
+      "name": "Pyro3 Outpost Col M Scrp Otlw 005",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c19a4cb9-0d72-4202-9fef-cd8be1df4326",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:37.035Z"
+    },
+    {
+      "id": "cb3c0ff6-5c25-46a0-a3bd-01ff89f047cf",
+      "name": "Pyro3 Outpost Col M Trdpst Indy 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "cb3c0ff6-5c25-46a0-a3bd-01ff89f047cf",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:37.545Z"
+    },
+    {
+      "id": "e30aad66-b1f8-4805-b85b-04d4f665cb1c",
+      "name": "Pyro3 Outpost Col S Frm Otlw 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e30aad66-b1f8-4805-b85b-04d4f665cb1c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:38.004Z"
+    },
+    {
+      "id": "b2c5fef1-80e8-4e1b-8bb1-592a906298e9",
+      "name": "Pyro4 Outpost Col Mcr Test Indy 001",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b2c5fef1-80e8-4e1b-8bb1-592a906298e9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:38.462Z"
+    },
+    {
+      "id": "f1017b15-7cca-4f7d-bf33-16178571aa72",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f1017b15-7cca-4f7d-bf33-16178571aa72",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:39.116Z"
+    },
+    {
+      "id": "85ec7c84-9ff7-4400-bd35-5e8b20727aea",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "85ec7c84-9ff7-4400-bd35-5e8b20727aea",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:39.600Z"
+    },
+    {
+      "id": "d899d7c3-8c0c-442c-9def-c4c37815659d",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d899d7c3-8c0c-442c-9def-c4c37815659d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:40.078Z"
+    },
+    {
+      "id": "dea7dbcf-cc94-48f4-bdac-f2eb955c2d0d",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "dea7dbcf-cc94-48f4-bdac-f2eb955c2d0d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:40.542Z"
+    },
+    {
+      "id": "ad396091-b2d0-4c8e-82b6-1fcbe7429a6a",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ad396091-b2d0-4c8e-82b6-1fcbe7429a6a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:41.003Z"
+    },
+    {
+      "id": "859feef1-32af-4864-8870-57c662a15aca",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "859feef1-32af-4864-8870-57c662a15aca",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:41.458Z"
+    },
+    {
+      "id": "1662aba5-c68d-4b28-ab39-045bb0748c8d",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1662aba5-c68d-4b28-ab39-045bb0748c8d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:42.014Z"
+    },
+    {
+      "id": "9e3bee94-dd4d-42aa-b345-c9ae453fef7d",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9e3bee94-dd4d-42aa-b345-c9ae453fef7d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:42.648Z"
+    },
+    {
+      "id": "7d215223-5688-4414-aabe-ff3724b9badd",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7d215223-5688-4414-aabe-ff3724b9badd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:43.123Z"
+    },
+    {
+      "id": "5ea8816e-5215-418f-a312-e9261b053c12",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5ea8816e-5215-418f-a312-e9261b053c12",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:43.571Z"
+    },
+    {
+      "id": "c1f3b0be-1cd3-434f-a68d-27560416718f",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c1f3b0be-1cd3-434f-a68d-27560416718f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:44.082Z"
+    },
+    {
+      "id": "d7a48e5e-3648-4e7c-a28c-ff11a1405753",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d7a48e5e-3648-4e7c-a28c-ff11a1405753",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:44.568Z"
+    },
+    {
+      "id": "33210fa5-559c-43c8-b3ad-2ec41fc31d52",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "33210fa5-559c-43c8-b3ad-2ec41fc31d52",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:45.052Z"
+    },
+    {
+      "id": "af01f884-3261-4d8d-b4e8-988b87a914cc",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "af01f884-3261-4d8d-b4e8-988b87a914cc",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:45.599Z"
+    },
+    {
+      "id": "a90af2b5-2b54-4acd-bcb8-ac6c9cbff188",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a90af2b5-2b54-4acd-bcb8-ac6c9cbff188",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:46.043Z"
+    },
+    {
+      "id": "d31686bd-a3fe-4f12-bb16-f3c2c0366bfb",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d31686bd-a3fe-4f12-bb16-f3c2c0366bfb",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:46.531Z"
+    },
+    {
+      "id": "f27576fa-efaa-49aa-8e74-b22b7dc50ea4",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f27576fa-efaa-49aa-8e74-b22b7dc50ea4",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:47.167Z"
+    },
+    {
+      "id": "9bc6e1e3-1faf-4bb0-a273-797e918d7231",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9bc6e1e3-1faf-4bb0-a273-797e918d7231",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:47.760Z"
+    },
+    {
+      "id": "4643a0bf-1e85-46ca-817b-eb07b0116249",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4643a0bf-1e85-46ca-817b-eb07b0116249",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:48.278Z"
+    },
+    {
+      "id": "cb5bf63b-cf5b-48e0-8327-1063d1970754",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "cb5bf63b-cf5b-48e0-8327-1063d1970754",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:48.761Z"
+    },
+    {
+      "id": "9ad3e571-bc7d-4423-987e-8d09838f0c5f",
+      "name": "QV Breaker Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "9ad3e571-bc7d-4423-987e-8d09838f0c5f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2026-12-31T12:16:49.263Z"
     }
   ]
 }
