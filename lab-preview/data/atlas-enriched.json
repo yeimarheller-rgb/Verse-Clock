@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2027-01-01T12:46:32.387Z",
+  "generatedAt": "2027-01-01T12:46:45.533Z",
   "catalogTotal": 2029,
-  "enrichedCount": 875,
+  "enrichedCount": 900,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -13331,6 +13331,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2027-01-01T12:46:32.206Z"
+    },
+    {
+      "id": "e2f6cee7-0ba7-40f6-ae1a-ce276a7a52ad",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e2f6cee7-0ba7-40f6-ae1a-ce276a7a52ad",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:34.460Z"
+    },
+    {
+      "id": "2f120b7b-8cdb-486e-b4ec-3ba66ff68053",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2f120b7b-8cdb-486e-b4ec-3ba66ff68053",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:34.919Z"
+    },
+    {
+      "id": "0f0d8cb2-265c-4f4e-bad7-391058e3a217",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0f0d8cb2-265c-4f4e-bad7-391058e3a217",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:35.349Z"
+    },
+    {
+      "id": "f478dcce-3c68-43fd-9a32-7382f924eb94",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f478dcce-3c68-43fd-9a32-7382f924eb94",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:35.807Z"
+    },
+    {
+      "id": "8849a75b-9ab2-43ab-9e7c-9df388f9b82b",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8849a75b-9ab2-43ab-9e7c-9df388f9b82b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:36.256Z"
+    },
+    {
+      "id": "5af753a8-f3c1-4d0d-9313-5e91021118c8",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5af753a8-f3c1-4d0d-9313-5e91021118c8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:36.742Z"
+    },
+    {
+      "id": "0b529e4c-3375-4243-91fb-5991a4b94e31",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0b529e4c-3375-4243-91fb-5991a4b94e31",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:37.170Z"
+    },
+    {
+      "id": "6cf23271-bf92-48f4-846a-1538125433f1",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6cf23271-bf92-48f4-846a-1538125433f1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:37.616Z"
+    },
+    {
+      "id": "d52746a7-83b8-451f-aabe-a71af0c7da4e",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d52746a7-83b8-451f-aabe-a71af0c7da4e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:38.157Z"
+    },
+    {
+      "id": "c2499505-0180-413e-84ba-a05749a1a376",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c2499505-0180-413e-84ba-a05749a1a376",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:38.604Z"
+    },
+    {
+      "id": "0ea5880b-8d48-42f8-8508-30f507ac9c43",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0ea5880b-8d48-42f8-8508-30f507ac9c43",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:39.062Z"
+    },
+    {
+      "id": "d9abc387-1925-4250-afae-a31ae7f923e7",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d9abc387-1925-4250-afae-a31ae7f923e7",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:39.585Z"
+    },
+    {
+      "id": "f87baf6c-c7be-4ba4-9967-a95a64abdafd",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f87baf6c-c7be-4ba4-9967-a95a64abdafd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:40.020Z"
+    },
+    {
+      "id": "93810eb8-96c6-4a50-8294-404bbd2b157e",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "93810eb8-96c6-4a50-8294-404bbd2b157e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:40.466Z"
+    },
+    {
+      "id": "476e1c96-8e79-484d-9b31-ae46b4e1be82",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "476e1c96-8e79-484d-9b31-ae46b4e1be82",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:40.969Z"
+    },
+    {
+      "id": "aa4e8a19-fd49-43f6-8589-2bccf66dfc5d",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "aa4e8a19-fd49-43f6-8589-2bccf66dfc5d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:41.391Z"
+    },
+    {
+      "id": "82b9d880-18aa-48f5-9579-cee98226195b",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "82b9d880-18aa-48f5-9579-cee98226195b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:41.812Z"
+    },
+    {
+      "id": "fc94cc6f-465a-4f3c-8f8f-d96d70fac9c6",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fc94cc6f-465a-4f3c-8f8f-d96d70fac9c6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:42.248Z"
+    },
+    {
+      "id": "d7e726ca-1902-43e9-9907-2e3eecb844d9",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d7e726ca-1902-43e9-9907-2e3eecb844d9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:42.700Z"
+    },
+    {
+      "id": "0219f8f9-0ad3-4125-9525-ba2effc3ff85",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0219f8f9-0ad3-4125-9525-ba2effc3ff85",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:43.124Z"
+    },
+    {
+      "id": "08339d12-7919-4e39-82da-a50828ea4c69",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "08339d12-7919-4e39-82da-a50828ea4c69",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:43.655Z"
+    },
+    {
+      "id": "7763af60-8a73-480a-9cbc-1fdcf03d29ab",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7763af60-8a73-480a-9cbc-1fdcf03d29ab",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:44.105Z"
+    },
+    {
+      "id": "26cdd268-5fac-47c9-a9ef-a5ca9ac946a6",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "26cdd268-5fac-47c9-a9ef-a5ca9ac946a6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:44.521Z"
+    },
+    {
+      "id": "4f0e8264-5c63-468e-b6cf-7a5c60e102c0",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4f0e8264-5c63-468e-b6cf-7a5c60e102c0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:44.920Z"
+    },
+    {
+      "id": "179a180c-f3ee-43c6-b137-a7a7e2983950",
+      "name": "QV Logistics Station",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "179a180c-f3ee-43c6-b137-a7a7e2983950",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-01T12:46:45.353Z"
     }
   ]
 }
