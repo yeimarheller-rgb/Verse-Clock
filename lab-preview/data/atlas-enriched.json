@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2027-01-02T11:26:48.646Z",
+  "generatedAt": "2027-01-02T11:26:59.308Z",
   "catalogTotal": 2029,
-  "enrichedCount": 1125,
+  "enrichedCount": 1150,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -17098,6 +17098,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2027-01-02T11:26:48.466Z"
+    },
+    {
+      "id": "65636d7f-5580-4efe-92a8-737eceee61fa",
+      "name": "Shubin Mining Facility SMCa-6",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "65636d7f-5580-4efe-92a8-737eceee61fa",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:50.396Z"
+    },
+    {
+      "id": "5d6e76c2-6ea7-48c9-b7a3-109f15016836",
+      "name": "Shubin Mining Facility SMCa-8",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5d6e76c2-6ea7-48c9-b7a3-109f15016836",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:50.776Z"
+    },
+    {
+      "id": "f560789f-0de6-42fe-87a3-649f7b718a7d",
+      "name": "Shubin Processing Facility SPAL-12",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f560789f-0de6-42fe-87a3-649f7b718a7d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:51.127Z"
+    },
+    {
+      "id": "c452b538-cc39-45fb-a0d8-a65d6d8ad7b1",
+      "name": "Shubin Processing Facility SPAL-16",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c452b538-cc39-45fb-a0d8-a65d6d8ad7b1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:51.487Z"
+    },
+    {
+      "id": "bf6f34eb-3509-4f09-82cb-07ee5b2f48fd",
+      "name": "Shubin Processing Facility SPAL-21",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bf6f34eb-3509-4f09-82cb-07ee5b2f48fd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:51.862Z"
+    },
+    {
+      "id": "20314166-d4e3-4a0d-8fef-ac1c0e2e9e97",
+      "name": "Shubin Processing Facility SPAL-3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "20314166-d4e3-4a0d-8fef-ac1c0e2e9e97",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:52.220Z"
+    },
+    {
+      "id": "2ef6101d-aa7e-46eb-beef-c7a8b85b27d6",
+      "name": "Shubin Processing Facility SPAL-7",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2ef6101d-aa7e-46eb-beef-c7a8b85b27d6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:52.607Z"
+    },
+    {
+      "id": "960aa900-6f22-4af2-83c2-c018374cdb14",
+      "name": "Shubin Processing Facility SPAL-9",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "960aa900-6f22-4af2-83c2-c018374cdb14",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:52.961Z"
+    },
+    {
+      "id": "297e55a7-2a4c-46d2-96f6-014b00541494",
+      "name": "Shubin Processing Facility SPMC-1",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "297e55a7-2a4c-46d2-96f6-014b00541494",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:53.318Z"
+    },
+    {
+      "id": "0aac290a-5be3-459c-91cf-343b9d8e2903",
+      "name": "Shubin Processing Facility SPMC-10",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0aac290a-5be3-459c-91cf-343b9d8e2903",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:53.678Z"
+    },
+    {
+      "id": "d732397e-7444-431b-bbea-adb6efb80965",
+      "name": "Shubin Processing Facility SPMC-11",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d732397e-7444-431b-bbea-adb6efb80965",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:54.031Z"
+    },
+    {
+      "id": "12719cdd-ca07-427a-955d-d5c2b6a60589",
+      "name": "Shubin Processing Facility SPMC-14",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "12719cdd-ca07-427a-955d-d5c2b6a60589",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:54.392Z"
+    },
+    {
+      "id": "ef16965b-48c1-4043-8576-cc0bdc36f7df",
+      "name": "Shubin Processing Facility SPMC-3",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ef16965b-48c1-4043-8576-cc0bdc36f7df",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:54.770Z"
+    },
+    {
+      "id": "7c2ff2ec-626d-47b4-bde2-062bfdbf51ad",
+      "name": "Shubin Processing Facility SPMC-5",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7c2ff2ec-626d-47b4-bde2-062bfdbf51ad",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:55.137Z"
+    },
+    {
+      "id": "1f0b9df7-2dd3-47da-9a18-f1bb8182e8ec",
+      "name": "Sloane Mining Compound-A",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1f0b9df7-2dd3-47da-9a18-f1bb8182e8ec",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:55.489Z"
+    },
+    {
+      "id": "c3a82f82-0027-4152-920e-63895009b7e0",
+      "name": "Sloane Mining Compound-B",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c3a82f82-0027-4152-920e-63895009b7e0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:55.854Z"
+    },
+    {
+      "id": "c497baa1-b10c-4fc9-8a26-da1189775316",
+      "name": "Sloane Mining Compound-C",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c497baa1-b10c-4fc9-8a26-da1189775316",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:56.215Z"
+    },
+    {
+      "id": "8617e09b-a658-4a30-8d06-22fcfc445209",
+      "name": "Sloane Mining Compound-D",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8617e09b-a658-4a30-8d06-22fcfc445209",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:56.571Z"
+    },
+    {
+      "id": "a0bd0531-d9ff-4828-acfc-416b7f57fbe6",
+      "name": "Slowburn Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a0bd0531-d9ff-4828-acfc-416b7f57fbe6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:56.929Z"
+    },
+    {
+      "id": "51d4fdfb-421d-49d9-b75a-2f1d531b7720",
+      "name": "Slowburn Depot",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "51d4fdfb-421d-49d9-b75a-2f1d531b7720",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:57.324Z"
+    },
+    {
+      "id": "3d72936b-d142-40b5-871d-49e0219c7b5e",
+      "name": "Smokestack",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3d72936b-d142-40b5-871d-49e0219c7b5e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:57.663Z"
+    },
+    {
+      "id": "d78536c3-c88f-4e06-8e1c-617d0747c7c6",
+      "name": "Solanki",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d78536c3-c88f-4e06-8e1c-617d0747c7c6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:58.016Z"
+    },
+    {
+      "id": "7c76625d-956c-4028-9649-bc29f037ac72",
+      "name": "Stag's Rut",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7c76625d-956c-4028-9649-bc29f037ac72",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:58.392Z"
+    },
+    {
+      "id": "3e9ec8c5-10fb-41f2-afdf-bc1e146dd2d6",
+      "name": "Stanton Gateway Clinic",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3e9ec8c5-10fb-41f2-afdf-bc1e146dd2d6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:58.767Z"
+    },
+    {
+      "id": "e365b479-6927-493a-bf85-a855b563e889",
+      "name": "Stanton4 U G F Industrial Greycat",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e365b479-6927-493a-bf85-a855b563e889",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:59.127Z"
     }
   ]
 }
