@@ -26750,17 +26750,17 @@
   ],
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2027-01-01T12:47:43.151Z",
+  "generatedAt": "2027-01-02T11:27:47.559Z",
   "definition": "Actionable includes resource associations from the commodity API, which are NOT confirmed mineable deposits or loot. verifiedOperationalExcludingCommodityAssociations excludes commodity-only evidence; it is not live server confirmation.",
   "counts": {
     "resourceAssociationsOnly": 139,
     "verifiedOperationalExcludingCommodityAssociations": 26,
     "total": 2029,
-    "consulted": 1000,
+    "consulted": 1250,
     "curated": 47,
     "withMissions": 0,
     "withResources": 144,
-    "withNearby": 27,
+    "withNearby": 41,
     "withServices": 10,
     "withPve": 16,
     "withPvp": 0,
@@ -30399,7 +30399,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30423,7 +30423,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30447,7 +30447,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30471,7 +30471,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30495,7 +30495,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30519,11 +30519,11 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -30543,7 +30543,7 @@
       "parent": "Delamar",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30567,7 +30567,7 @@
       "parent": "Delamar",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30591,7 +30591,7 @@
       "parent": "Delamar",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30615,7 +30615,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30639,7 +30639,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -30663,7 +30663,7 @@
       "parent": "Nyx",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -41893,7 +41893,7 @@
       "parent": "Stanton Gateway",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42085,11 +42085,11 @@
       "parent": "Pyro V",
       "type": "Moon",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -42117,7 +42117,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -42205,7 +42205,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42229,7 +42229,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42253,7 +42253,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42277,7 +42277,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42301,7 +42301,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42325,7 +42325,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42349,7 +42349,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42373,7 +42373,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42397,7 +42397,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42421,7 +42421,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42445,7 +42445,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42469,7 +42469,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42493,7 +42493,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42517,7 +42517,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42541,7 +42541,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42565,7 +42565,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42589,7 +42589,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -42613,7 +42613,7 @@
       "parent": "Pyro",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55682,7 +55682,7 @@
       "parent": "Rod's Fuel 'N Supplies",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55730,7 +55730,7 @@
       "parent": "Terminus",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55754,7 +55754,7 @@
       "parent": "Ruin Station",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55778,11 +55778,11 @@
       "parent": "Terminus",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": true,
         "pve": false,
         "pvp": false,
@@ -55813,7 +55813,7 @@
       "parent": "Pyro I",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55837,7 +55837,7 @@
       "parent": "Pyro IV",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55861,7 +55861,7 @@
       "parent": "Terminus",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55885,7 +55885,7 @@
       "parent": "Vatra",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -55917,7 +55917,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55941,7 +55941,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55965,7 +55965,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -55989,7 +55989,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56013,7 +56013,7 @@
       "parent": "Pyro I",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56071,7 +56071,7 @@
       "parent": "Starlight Service Station",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56095,11 +56095,11 @@
       "parent": "Pyro",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -56119,7 +56119,7 @@
       "parent": "Terminus",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56143,7 +56143,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56167,7 +56167,7 @@
       "parent": "Terminus",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56223,7 +56223,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -56255,7 +56255,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56343,7 +56343,7 @@
       "parent": "Terminus",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56367,7 +56367,7 @@
       "parent": "Bloom",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56391,7 +56391,7 @@
       "parent": "Monox",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56871,7 +56871,7 @@
       "parent": "Yela",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56919,7 +56919,7 @@
       "parent": "Stanton",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -56967,7 +56967,7 @@
       "parent": "Daymar",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57111,11 +57111,11 @@
       "parent": "Hurston",
       "type": "Moon",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57239,11 +57239,11 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57271,7 +57271,7 @@
       "parent": "ARC L1",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57295,11 +57295,11 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57327,7 +57327,7 @@
       "parent": "ARC L2",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57351,11 +57351,11 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57383,7 +57383,7 @@
       "parent": "ARC L3",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57407,11 +57407,11 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57439,7 +57439,7 @@
       "parent": "ARC L4",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57463,11 +57463,11 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -57495,7 +57495,7 @@
       "parent": "ARC L5",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -57759,11 +57759,11 @@
       "parent": "Stanton",
       "type": "Planet",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -58599,7 +58599,7 @@
       "parent": "ArcCorp",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -58647,11 +58647,11 @@
       "parent": "Hurston",
       "type": "Moon",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -58703,7 +58703,7 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -58727,7 +58727,7 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -58751,7 +58751,7 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -58775,7 +58775,7 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -58799,7 +58799,7 @@
       "parent": "Stanton",
       "type": "Asteroid",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -59131,7 +59131,7 @@
       "parent": "Crusader",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -59155,11 +59155,11 @@
       "parent": "ArcCorp",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -76115,7 +76115,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76139,7 +76139,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76163,7 +76163,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76187,7 +76187,7 @@
       "parent": "Magda",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76211,7 +76211,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76235,7 +76235,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76259,7 +76259,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76283,7 +76283,7 @@
       "parent": "Magda",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76307,7 +76307,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76331,7 +76331,7 @@
       "parent": "Magda",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76355,7 +76355,7 @@
       "parent": "Clio",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76379,7 +76379,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76403,7 +76403,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76427,7 +76427,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76451,7 +76451,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76475,7 +76475,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76499,7 +76499,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76523,7 +76523,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76547,7 +76547,7 @@
       "parent": "Lyria",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76571,7 +76571,7 @@
       "parent": "Magda",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76595,7 +76595,7 @@
       "parent": "Magda",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76619,7 +76619,7 @@
       "parent": "Calliope",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76643,7 +76643,7 @@
       "parent": "Aberdeen",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76667,7 +76667,7 @@
       "parent": "Euterpe",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76691,7 +76691,7 @@
       "parent": "Calliope",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76715,7 +76715,7 @@
       "parent": "Ita",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76739,7 +76739,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76763,7 +76763,7 @@
       "parent": "Euterpe",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76787,7 +76787,7 @@
       "parent": "Euterpe",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76811,7 +76811,7 @@
       "parent": "Aberdeen",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76835,7 +76835,7 @@
       "parent": "Ita",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76859,7 +76859,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76883,7 +76883,7 @@
       "parent": "Aberdeen",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76907,7 +76907,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76931,7 +76931,7 @@
       "parent": "Calliope",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76955,7 +76955,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -76979,7 +76979,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77003,7 +77003,7 @@
       "parent": "Ita",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77027,7 +77027,7 @@
       "parent": "Arial",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77051,7 +77051,7 @@
       "parent": "Calliope",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77075,7 +77075,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77099,7 +77099,7 @@
       "parent": "Aberdeen",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77123,7 +77123,7 @@
       "parent": "Aberdeen",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77147,7 +77147,7 @@
       "parent": "Ita",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77171,7 +77171,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77195,7 +77195,7 @@
       "parent": "Calliope",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77219,7 +77219,7 @@
       "parent": "Euterpe",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77243,7 +77243,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77267,7 +77267,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77291,7 +77291,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77315,7 +77315,7 @@
       "parent": "Euterpe",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77339,7 +77339,7 @@
       "parent": "ArcCorp",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77363,7 +77363,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77387,7 +77387,7 @@
       "parent": "Clio",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77411,7 +77411,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77435,7 +77435,7 @@
       "parent": "Clio",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77459,7 +77459,7 @@
       "parent": "Clio",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77483,7 +77483,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77507,7 +77507,7 @@
       "parent": "Wala",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77531,7 +77531,7 @@
       "parent": "Ita",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77555,7 +77555,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77579,7 +77579,7 @@
       "parent": "Clio",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77603,7 +77603,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77627,7 +77627,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77651,7 +77651,7 @@
       "parent": "microTech",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77675,7 +77675,7 @@
       "parent": "Hurston",
       "type": "<= UNINITIALIZED =>",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77699,7 +77699,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": true,
@@ -77764,7 +77764,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
@@ -77829,7 +77829,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
@@ -77894,7 +77894,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
@@ -77959,7 +77959,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -77983,7 +77983,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78007,7 +78007,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78031,7 +78031,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78055,7 +78055,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78079,7 +78079,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78103,7 +78103,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78127,7 +78127,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78151,7 +78151,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78175,7 +78175,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78199,7 +78199,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78223,7 +78223,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78247,7 +78247,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78271,7 +78271,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78319,7 +78319,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78343,7 +78343,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78367,7 +78367,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -78399,7 +78399,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78423,7 +78423,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78447,7 +78447,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78471,7 +78471,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78495,7 +78495,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78519,7 +78519,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78543,7 +78543,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78567,7 +78567,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78591,7 +78591,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78615,7 +78615,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78639,7 +78639,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78663,7 +78663,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": true,
@@ -78695,7 +78695,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78719,7 +78719,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78743,7 +78743,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78767,7 +78767,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78791,7 +78791,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78815,7 +78815,7 @@
       "parent": "Seraphim Station",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78839,11 +78839,11 @@
       "parent": "Crusader",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
-        "nearby": false,
+        "nearby": true,
         "services": false,
         "pve": false,
         "pvp": false,
@@ -78863,7 +78863,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78887,7 +78887,7 @@
       "parent": "Euterpe",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78911,7 +78911,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78935,7 +78935,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78959,7 +78959,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -78983,7 +78983,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79007,7 +79007,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79031,7 +79031,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79055,7 +79055,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79079,7 +79079,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79103,7 +79103,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79127,7 +79127,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79151,7 +79151,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79175,7 +79175,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79199,7 +79199,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79223,7 +79223,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79247,7 +79247,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79271,7 +79271,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79295,7 +79295,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79319,7 +79319,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79343,7 +79343,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79367,7 +79367,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79391,7 +79391,7 @@
       "parent": "Calliope",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79415,7 +79415,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79439,7 +79439,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79463,7 +79463,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79487,7 +79487,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79511,7 +79511,7 @@
       "parent": "Arial",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79535,7 +79535,7 @@
       "parent": "<= UNINITIALIZED =>",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79711,7 +79711,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79735,7 +79735,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79759,7 +79759,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79783,7 +79783,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79807,7 +79807,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79865,7 +79865,7 @@
       "parent": "Terra Gateway",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79889,7 +79889,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79913,7 +79913,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79937,7 +79937,7 @@
       "parent": "Arial",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79961,7 +79961,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -79985,7 +79985,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80009,7 +80009,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80065,7 +80065,7 @@
       "parent": "microTech",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80089,7 +80089,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80113,7 +80113,7 @@
       "parent": "Ita",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80161,7 +80161,7 @@
       "parent": "Ita",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80209,7 +80209,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80233,7 +80233,7 @@
       "parent": "Cellin",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80257,7 +80257,7 @@
       "parent": "Clio",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80281,7 +80281,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80305,7 +80305,7 @@
       "parent": "Yela",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80377,7 +80377,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": true,
@@ -80442,7 +80442,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
@@ -80507,7 +80507,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": true,
@@ -80579,7 +80579,7 @@
       "parent": "Aberdeen",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": true,
         "missions": false,
         "resources": false,
@@ -80644,7 +80644,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80700,7 +80700,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80724,7 +80724,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80748,7 +80748,7 @@
       "parent": "Stanton",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80772,7 +80772,7 @@
       "parent": "Stanton",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80796,7 +80796,7 @@
       "parent": "Stanton",
       "type": "Manmade",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80820,7 +80820,7 @@
       "parent": "Wala",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80868,7 +80868,7 @@
       "parent": "Daymar",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80892,7 +80892,7 @@
       "parent": "Lyria",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
@@ -80948,7 +80948,7 @@
       "parent": "Hurston",
       "type": "Outpost",
       "flags": {
-        "consulted": false,
+        "consulted": true,
         "curated": false,
         "missions": false,
         "resources": false,
