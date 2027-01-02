@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2027-01-01T12:47:40.193Z",
+  "generatedAt": "2027-01-02T11:26:04.803Z",
   "catalogTotal": 2029,
-  "enrichedCount": 1000,
+  "enrichedCount": 1025,
   "coverage": {
     "missions": 0,
     "resources": 0,
@@ -15206,6 +15206,381 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2027-01-01T12:47:40.012Z"
+    },
+    {
+      "id": "8f78ebfc-cecb-4933-86b3-80f3e34cf40a",
+      "name": "Rico's Remains",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8f78ebfc-cecb-4933-86b3-80f3e34cf40a",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:55.265Z"
+    },
+    {
+      "id": "0c5e44b1-2ef3-4e62-98c9-37bb4e49f43d",
+      "name": "Rock Bottom",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0c5e44b1-2ef3-4e62-98c9-37bb4e49f43d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:55.667Z"
+    },
+    {
+      "id": "88505906-4318-4fee-9ecd-748b8db3483c",
+      "name": "Rod's Clinic",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "88505906-4318-4fee-9ecd-748b8db3483c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:56.111Z"
+    },
+    {
+      "id": "443703c2-9701-4e7d-b3f6-7aaf3132ed39",
+      "name": "Rolo's Crater",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "443703c2-9701-4e7d-b3f6-7aaf3132ed39",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:56.496Z"
+    },
+    {
+      "id": "aa347865-7054-4578-b96b-7e0108259909",
+      "name": "Rough Landing",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "aa347865-7054-4578-b96b-7e0108259909",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:56.846Z"
+    },
+    {
+      "id": "5d966ec0-49b6-4bd0-9634-62883757fa8e",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "5d966ec0-49b6-4bd0-9634-62883757fa8e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:57.216Z"
+    },
+    {
+      "id": "b25b53ea-a3a1-43c3-aa4d-2777a01eb667",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b25b53ea-a3a1-43c3-aa4d-2777a01eb667",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:57.573Z"
+    },
+    {
+      "id": "647d4ee7-f5a0-4a56-bc62-922b1b9031ee",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "647d4ee7-f5a0-4a56-bc62-922b1b9031ee",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:57.936Z"
+    },
+    {
+      "id": "ad9d5e93-0bef-4905-b8bd-97283f0ba110",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ad9d5e93-0bef-4905-b8bd-97283f0ba110",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:58.305Z"
+    },
+    {
+      "id": "51207d0f-a361-4f84-ba59-faacd6c8618c",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "51207d0f-a361-4f84-ba59-faacd6c8618c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:58.675Z"
+    },
+    {
+      "id": "a881b282-66a6-4bbc-81d8-3983628b0853",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a881b282-66a6-4bbc-81d8-3983628b0853",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:59.041Z"
+    },
+    {
+      "id": "8308ecc9-76ae-4ec5-9c47-55ea1c5a9b22",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "8308ecc9-76ae-4ec5-9c47-55ea1c5a9b22",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:59.421Z"
+    },
+    {
+      "id": "c77c3bfb-2bc3-4cd0-b5b1-571f7927fb7e",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "c77c3bfb-2bc3-4cd0-b5b1-571f7927fb7e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:25:59.804Z"
+    },
+    {
+      "id": "ea2e87f5-8c81-4975-9d37-60538a04e973",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "ea2e87f5-8c81-4975-9d37-60538a04e973",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:00.181Z"
+    },
+    {
+      "id": "f81954c0-8d17-40b5-8c41-d3c38b1e1894",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f81954c0-8d17-40b5-8c41-d3c38b1e1894",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:00.548Z"
+    },
+    {
+      "id": "639d7adf-860b-4c0c-b0bf-10e16d5dad88",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "639d7adf-860b-4c0c-b0bf-10e16d5dad88",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:00.913Z"
+    },
+    {
+      "id": "fe3950f6-0244-4c83-a50f-9a329877ffe1",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fe3950f6-0244-4c83-a50f-9a329877ffe1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:01.305Z"
+    },
+    {
+      "id": "2d3044be-6670-4d2f-bd60-3302ef4b2da3",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2d3044be-6670-4d2f-bd60-3302ef4b2da3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:01.741Z"
+    },
+    {
+      "id": "2f1c0110-6340-4332-b804-f7848cfeb022",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2f1c0110-6340-4332-b804-f7848cfeb022",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:02.158Z"
+    },
+    {
+      "id": "380db38a-adbd-42b8-8234-b95a6864d313",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "380db38a-adbd-42b8-8234-b95a6864d313",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:02.598Z"
+    },
+    {
+      "id": "a5b0dae4-a50a-4f5a-b28f-e9977545cbc3",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a5b0dae4-a50a-4f5a-b28f-e9977545cbc3",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:02.985Z"
+    },
+    {
+      "id": "bb3751f4-c194-4597-8294-95db19ffd771",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "bb3751f4-c194-4597-8294-95db19ffd771",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:03.396Z"
+    },
+    {
+      "id": "90ebaa2b-a8da-47b5-9a2f-ae2d9373f650",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "90ebaa2b-a8da-47b5-9a2f-ae2d9373f650",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:03.806Z"
+    },
+    {
+      "id": "d68e500c-386b-4d06-9d88-57f90460220f",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d68e500c-386b-4d06-9d88-57f90460220f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:04.188Z"
+    },
+    {
+      "id": "b374f34d-60f5-4e72-9068-dd4951489056",
+      "name": "RSI Event Platform",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "b374f34d-60f5-4e72-9068-dd4951489056",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:26:04.623Z"
     }
   ]
 }
