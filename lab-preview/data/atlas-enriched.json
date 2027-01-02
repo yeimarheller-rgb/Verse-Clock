@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "5.0.0-LIVE.13486822",
-  "generatedAt": "2027-01-02T11:27:34.751Z",
+  "generatedAt": "2027-01-02T11:27:45.600Z",
   "catalogTotal": 2029,
-  "enrichedCount": 1225,
+  "enrichedCount": 1250,
   "coverage": {
     "missions": 0,
     "resources": 0,
-    "nearby": 40
+    "nearby": 41
   },
   "locations": [
     {
@@ -19259,6 +19259,387 @@
         "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
       },
       "checkedAt": "2027-01-02T11:27:34.570Z"
+    },
+    {
+      "id": "56766dff-ec1c-4e6c-8f57-58e28dce6dd1",
+      "name": "Asteroid Cluster Base Pyro Encounter Region Aand B",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "56766dff-ec1c-4e6c-8f57-58e28dce6dd1",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:36.341Z"
+    },
+    {
+      "id": "874a87c7-b04e-40b8-bd7e-ac3a84edd777",
+      "name": "Asteroid Cluster Base Pyro Encounter Region Aand C",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "874a87c7-b04e-40b8-bd7e-ac3a84edd777",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:36.721Z"
+    },
+    {
+      "id": "6f76822f-42a6-4e0c-b294-0581333779df",
+      "name": "Asteroid Cluster Base Pyro Encounter Region B",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6f76822f-42a6-4e0c-b294-0581333779df",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:37.090Z"
+    },
+    {
+      "id": "4f35778b-7db1-49a1-9103-44d801432048",
+      "name": "Asteroid Cluster Base Pyro Encounter Region Band D",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4f35778b-7db1-49a1-9103-44d801432048",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:37.507Z"
+    },
+    {
+      "id": "f385b427-74e1-4023-851e-b41cc0cc5654",
+      "name": "Asteroid Cluster Base Pyro Encounter Region C",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "f385b427-74e1-4023-851e-b41cc0cc5654",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:37.890Z"
+    },
+    {
+      "id": "a1834791-f2cc-410e-bd27-459eb841513f",
+      "name": "Asteroid Cluster Base Pyro Encounter Region D",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a1834791-f2cc-410e-bd27-459eb841513f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:38.292Z"
+    },
+    {
+      "id": "4a92b0e1-be94-401e-b549-7e1ac00a657d",
+      "name": "Asteroid Cluster Delamar 100Km",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "4a92b0e1-be94-401e-b549-7e1ac00a657d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:38.665Z"
+    },
+    {
+      "id": "fb69b343-181c-4f49-8bdf-44582aa7246d",
+      "name": "Asteroid Cluster Delamar 150Km",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "fb69b343-181c-4f49-8bdf-44582aa7246d",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:39.023Z"
+    },
+    {
+      "id": "636dc325-fe33-4955-8c4e-ee81600b9b28",
+      "name": "Asteroid Cluster Delamar 55Km",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "636dc325-fe33-4955-8c4e-ee81600b9b28",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:39.415Z"
+    },
+    {
+      "id": "0007b9e3-a737-4bf5-b937-9cd3c6263fbe",
+      "name": "Asteroid Cluster Pyro",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "0007b9e3-a737-4bf5-b937-9cd3c6263fbe",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:39.787Z"
+    },
+    {
+      "id": "6b14c5fc-68e9-4bc6-ae12-1a27eb036b81",
+      "name": "Asteroid Mining Base",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6b14c5fc-68e9-4bc6-ae12-1a27eb036b81",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:40.163Z"
+    },
+    {
+      "id": "7ee7edbf-1b77-4fb5-9fa3-d2b86ba99052",
+      "name": "Asteroid Mining Base",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "7ee7edbf-1b77-4fb5-9fa3-d2b86ba99052",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:40.573Z"
+    },
+    {
+      "id": "efdaa0b6-1f7f-4b30-a3fa-b2d50248957e",
+      "name": "Asteroid Mining Base",
+      "system": "Nyx System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "efdaa0b6-1f7f-4b30-a3fa-b2d50248957e",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:40.938Z"
+    },
+    {
+      "id": "1d26b64b-e044-4adf-b230-aaa99dc4b3f0",
+      "name": "Asteroid Mining Base",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "1d26b64b-e044-4adf-b230-aaa99dc4b3f0",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:41.300Z"
+    },
+    {
+      "id": "a68c0a1f-d454-4635-b644-dc8c867b5f8b",
+      "name": "Asteroid Mining Base",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "a68c0a1f-d454-4635-b644-dc8c867b5f8b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:41.663Z"
+    },
+    {
+      "id": "e2104d36-aab9-44a5-8c9f-e3a147f5aa3c",
+      "name": "Asteroid Mining Base",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "e2104d36-aab9-44a5-8c9f-e3a147f5aa3c",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:42.054Z"
+    },
+    {
+      "id": "3a9ad441-b058-4712-8911-3c3a3eeb8b56",
+      "name": "Asteroid Mining Base",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "3a9ad441-b058-4712-8911-3c3a3eeb8b56",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:42.431Z"
+    },
+    {
+      "id": "6f3b9912-2f42-497e-9e0f-435ce43d3e9b",
+      "name": "Asteroid Mining Base",
+      "system": "Pyro System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "6f3b9912-2f42-497e-9e0f-435ce43d3e9b",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:42.804Z"
+    },
+    {
+      "id": "04ff332d-e355-45bf-ab16-04df30fe0a44",
+      "name": "Asteroid Mining Base",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "04ff332d-e355-45bf-ab16-04df30fe0a44",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:43.203Z"
+    },
+    {
+      "id": "75f34f42-a4f5-4d01-80cb-35422ecb9db8",
+      "name": "Asteroid Mining Base",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "75f34f42-a4f5-4d01-80cb-35422ecb9db8",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:43.566Z"
+    },
+    {
+      "id": "d1818d52-e4d6-4587-a679-600593f873e9",
+      "name": "Asteroid Mining Base",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d1818d52-e4d6-4587-a679-600593f873e9",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:43.957Z"
+    },
+    {
+      "id": "2cb3d58e-1e0b-4f25-b2d3-dd76cbc15fd6",
+      "name": "Asteroid Mining Base",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "2cb3d58e-1e0b-4f25-b2d3-dd76cbc15fd6",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:44.310Z"
+    },
+    {
+      "id": "d12b0f75-aba9-4a5b-91f0-f23182c60445",
+      "name": "Asteroid Mining Base",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "d12b0f75-aba9-4a5b-91f0-f23182c60445",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:44.674Z"
+    },
+    {
+      "id": "07b47705-a5b7-4bb2-b339-3dad7d590a0f",
+      "name": "August Dunlow Exhibition Hall",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "07b47705-a5b7-4bb2-b339-3dad7d590a0f",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:45.044Z"
+    },
+    {
+      "id": "164ca676-83eb-448d-ab0b-1ddde8a9c0bd",
+      "name": "Baijini Point",
+      "system": "Stanton System",
+      "missions": [],
+      "resources": [],
+      "nearbyLocations": [
+        {
+          "name": "Baijini Point Clinic",
+          "detail": "Instalación dependiente registrada",
+          "confidence": "API / jerarquía"
+        }
+      ],
+      "source": {
+        "provider": "Star Citizen Wiki API",
+        "uuid": "164ca676-83eb-448d-ab0b-1ddde8a9c0bd",
+        "version": "5.0.0-LIVE.13486822",
+        "endpoint": "/api/locations/{identifier}?include=children,resources,missions"
+      },
+      "checkedAt": "2027-01-02T11:27:45.421Z"
     }
   ]
 }
